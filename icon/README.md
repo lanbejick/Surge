@@ -4,7 +4,7 @@
 
 1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　白色图标，适合深色背景
 2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　白色图标配浅阴影，地区简称用中灰字
-3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　品牌配色、渐变简称和圆角方旗
+3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　品牌配色、渐变简称和旗帜
 
 <details>
 <summary>仅订阅国家和地区（每套 759 个图标）</summary>

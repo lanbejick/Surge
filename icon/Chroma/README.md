@@ -14,15 +14,15 @@
 | 检索词 | 样式 |
 | --- | --- |
 | `Code-Chroma` | 渐变色底、白色简称 |
-| `Flag-Chroma` | 圆角方旗，部分图案使用透明镂空 |
+| `Flag-Chroma` | 渐变旗帜，部分图案使用透明镂空 |
 | `Color.png` | 原色横旗，沿用原有文件 |
 
-图标均为 108 × 108 透明底 PNG。新版使用独立路径，导入后可在策略组中自行选择。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
+图标均为 108 × 108 透明底 PNG，图案大小和留白与 Qure Light 对应图标一致。新版使用独立路径，导入后可在策略组中自行选择。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
 
 ## 来源
 
-- 图形、索引与全拼来自本仓库的 [Qure Light 扩展库](../README.md#素材来源)，原项目为 [Koolson/Qure](https://github.com/Koolson/Qure)。配色、渐变和方旗风格参考 [Orz-3/mini Color](https://github.com/Orz-3/mini)。
-- 方旗以 [flag-icons](https://github.com/lipis/flag-icons) 为基础，部分线条及徽记为适应小尺寸显示作了简化。地区名称和代码沿用原库。参见 [flag-icons 许可](../flag-icons-LICENSE.txt)和 [CLDR 许可](../CLDR-LICENSE.txt)。
+- 图形、索引与全拼来自本仓库的 [Qure Light 扩展库](../README.md#素材来源)，原项目为 [Koolson/Qure](https://github.com/Koolson/Qure)。配色和渐变风格参考 [Orz-3/mini Color](https://github.com/Orz-3/mini)。
+- 旗帜以 [flag-icons](https://github.com/lipis/flag-icons) 为基础，部分线条及徽记为适应小尺寸显示作了简化。地区名称和代码沿用原库。参见 [flag-icons 许可](../flag-icons-LICENSE.txt)和 [CLDR 许可](../CLDR-LICENSE.txt)。
 - 部分品牌图形来自 [Lobe Icons](https://github.com/lobehub/lobe-icons) 和 [Rex](https://rexnow.tv/)。参见 [Lobe Icons 许可](../lobe-icons-LICENSE.txt)。
 
 非官方扩展，保留原项目使用限制。仅供个人学习与交流，请勿用于商业用途或牟利。商标及原图权利归各自权利人所有。
