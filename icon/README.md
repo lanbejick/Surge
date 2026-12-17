@@ -9,16 +9,18 @@
 | Codes | 两字母简称 | 253 |
 | Flags | 白色镂空旗帜 | 253 |
 | Color | 彩色旗帜 | 253 |
-| Original | Qure Light 原图，另加检索词 | 319 |
-| Brands | Antigravity、OpenAI、Codex 单色图标 | 3 |
+| Original | Qure Light 原图，另加检索词（另存原版 N） | 318 |
+| Brands | Antigravity、OpenAI、Codex 和加宽的 Netflix N | 4 |
 
 完整清单包含全部 1,081 条记录，原图与国家分类中有部分相同的素材。国家和地区清单包含 759 条记录。单色图标中的徽记做了简化，条纹布局相同的旗帜可用简称或彩色版区分。
 
 可按品牌名搜索 `Netflix`、`Antigravity`、`OpenAI`、`Codex`，也可分别输入 `naifei`、`fanzhongli`、`kaifangrengongzhineng`、`biancheng`。
+
+Netflix 的 N 在完整清单中采用 40 × 66 像素的加宽版，画布仍为 108 × 108。原版 N 保留在 Original 文件夹，NETFLIX 字标保持不变。
 
 ## 素材来源
 
 - [Koolson/Qure](https://github.com/Koolson/Qure) 的 [Qure Light 原版清单](https://github.com/Koolson/Qure/blob/master/Other/QureLight-All.json)。本目录是非官方扩展，仅供个人学习与交流，原图及商标权利归各自权利人所有，请遵守原项目的使用说明，勿用于商业用途或牟利。
 - 补充图标参照原版尺寸绘制，旗帜图形参考 [flag-icons](https://github.com/lipis/flag-icons)，附 [MIT 许可](flag-icons-LICENSE.txt)。
 - 国家与地区代码参考 ISO 3166-1，名称参考 [Unicode CLDR](https://github.com/unicode-org/cldr-json)，附 [Unicode 许可](CLDR-LICENSE.txt)。另收录 UK、EU、UN、XK。
-- Brands 目录使用 [Lobe Icons](https://github.com/lobehub/lobe-icons) 的单色 SVG（`@lobehub/icons-static-svg` 1.107.0），按本库尺寸导出为透明底白色 PNG，附 [MIT 许可](lobe-icons-LICENSE.txt)。品牌标志归各自权利人所有。
+- Brands 目录中的 Antigravity、OpenAI、Codex 使用 [Lobe Icons](https://github.com/lobehub/lobe-icons) 的单色 SVG（`@lobehub/icons-static-svg` 1.107.0），按本库尺寸导出为透明底白色 PNG，附 [MIT 许可](lobe-icons-LICENSE.txt)。品牌标志归各自权利人所有。
