@@ -8,7 +8,8 @@
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
-# MCP 交互组件由独立域名下的动态子域加载。
+# MCP 客户端与交互内容使用各自的域名，按后缀覆盖动态子域。
+DOMAIN-SUFFIX,claudemcpclient.com
 DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,anthropic.com
 # Anthropic 托管的 Google Cloud 接口与下方 Vertex AI 的区域接口分别匹配。
@@ -18,6 +19,8 @@ DOMAIN,claude.googleapis.com
 # chatgpt.com 同时覆盖 Codex 流式请求与网页 WebSocket，文件与静态资源单独匹配。
 # https://help.openai.com/en/articles/9247338
 DOMAIN-SUFFIX,chatgpt.com
+# ChatGPT Sites 发布的站点使用独立子域，不包括用户绑定的自定义域名。
+DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
@@ -92,6 +95,9 @@ DOMAIN,aiplatform.mtls.googleapis.com
 DOMAIN-SUFFIX,antigravity.google
 # 网页应用位于 google.com 下，不能由上面的 .google 域名覆盖。
 DOMAIN-SUFFIX,antigravity.google.com
+# 补充 Antigravity 独立域名，静态资源只匹配指定主机，避免接管其他 Google 用户内容。
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
