@@ -14,6 +14,9 @@ DOMAIN-SUFFIX,anthropic.com
 # Anthropic 托管的 Google Cloud 接口与下方 Vertex AI 的区域接口分别匹配。
 DOMAIN,claude.googleapis.com
 
+# Claude 登录使用 hCaptcha，资源子域会变化，按后缀匹配。其他网站的 hCaptcha 请求也会使用此策略。
+DOMAIN-SUFFIX,hcaptcha.com
+
 # ChatGPT / OpenAI API / Codex
 # chatgpt.com 同时覆盖 Codex 流式请求与网页 WebSocket，文件与静态资源单独匹配。
 # https://help.openai.com/en/articles/9247338
@@ -137,9 +140,10 @@ DOMAIN,platform.museai.com
 DOMAIN,preview.museai.com
 DOMAIN,voice.museai.com
 
-# Muse 的工作区、实时通信和智能体。Meta 账号登录也用于其他产品，限定到登录主机。
+# Muse 的工作区、实时通信和智能体。Meta 账号登录和账号中心也用于其他产品，仅匹配这两个主机。
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN,auth.meta.com
+DOMAIN,accountscenter.meta.com
 DOMAIN,agent.meta.ai
 DOMAIN,ecto1.meta.ai
 DOMAIN,hatch.meta.ai
