@@ -8,6 +8,8 @@
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
+# MCP 交互组件由独立域名下的动态子域加载。
+DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,anthropic.com
 # Anthropic 托管的 Google Cloud 接口与下方 Vertex AI 的区域接口分别匹配。
 DOMAIN,claude.googleapis.com
@@ -80,6 +82,8 @@ DOMAIN,aiplatform.mtls.googleapis.com
 # Antigravity 与 IDE。限定到官方域名及更新服务，避免关键词误匹配无关网站。
 # https://antigravity.google/docs/business/networking/
 DOMAIN-SUFFIX,antigravity.google
+# 网页应用位于 google.com 下，不能由上面的 .google 域名覆盖。
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
@@ -111,3 +115,30 @@ DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN,subscriptionsfirstparty-pa.googleapis.com
 DOMAIN,identitytoolkit.googleapis.com
 DOMAIN-SUFFIX,accounts.google.com
+
+# Muse 网页、登录、API、应用跳转、预览和开发者平台
+# muse.ai 已覆盖 auth、api、applink、preview 和 platform，另一个域仅匹配实际使用的主机。
+DOMAIN-SUFFIX,muse.ai
+DOMAIN,production.museai.com
+DOMAIN,platform.museai.com
+DOMAIN,preview.museai.com
+DOMAIN,voice.museai.com
+
+# Muse 的工作区、实时通信和智能体。Meta 账号登录也用于其他产品，限定到登录主机。
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN,auth.meta.com
+DOMAIN,agent.meta.ai
+DOMAIN,ecto1.meta.ai
+DOMAIN,hatch.meta.ai
+DOMAIN,gateway.meta.ai
+DOMAIN,edge-chat.meta.ai
+DOMAIN,edge-chat-latest.meta.ai
+DOMAIN,shortwave.meta.ai
+
+# 只匹配 Muse 页面声明的用户内容与应用预览子域，不接管通用 CDN 或整个 workers.dev。
+DOMAIN-SUFFIX,h.metaaiusercontent.com
+DOMAIN-SUFFIX,s.metaaiusercontent.com
+DOMAIN-SUFFIX,cf.metaaiusercontent.com
+DOMAIN-SUFFIX,s.ecto1usercontent.com
+DOMAIN-SUFFIX,cf.ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
