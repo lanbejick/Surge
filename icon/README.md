@@ -4,7 +4,7 @@
 
 1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　284 个白色应用、品牌及策略图标，适合深色背景
 2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　1,043 个图标，保留浅阴影、地区简称和旗帜
-3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　293 个彩色应用、品牌及策略图标
+3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　294 个彩色应用、品牌及策略图标
 4. **[完整国旗 · Qure Flags](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureFlags-All.json)**　1,012 个图标，覆盖 253 个国家和地区条目，每个条目有四种旗帜
 
 已订阅白色或彩色的用户，刷新原订阅后即可移除其中的旗帜和地区简称。要保留旗帜，请添加「完整国旗」。已选用图标的图片地址保持不变。
