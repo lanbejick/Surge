@@ -9,10 +9,10 @@
 | Codes | 两字母简称 | 253 |
 | Flags | 白色镂空旗帜 | 253 |
 | Color | 彩色旗帜 | 253 |
-| Original | Qure Light 原图，另加检索词（另存原版 N） | 318 |
+| Original | Qure Light 原图（仅统计清单收录项） | 279 |
 | Brands | Antigravity、OpenAI、Codex、Rex 和加宽的 Netflix N | 5 |
 
-完整清单包含全部 1,082 条记录，原图与国家分类中有部分相同的素材。国家和地区清单包含 759 条记录。单色图标中的徽记做了简化，条纹布局相同的旗帜可用简称或彩色版区分。
+完整清单包含 1,043 条记录。原版中与国家分类重复的 38 项和重复的 AIA 字标已从清单移除，原文件仍可通过旧链接使用。国家和地区清单包含 759 条记录。所有简称和单色旗均居中显示，外框为 72 × 52 像素。海地、圣马力诺、玻利维亚的单色徽记做了简化，圣赫勒拿彩色旗采用带盾徽的岛旗。不同地区仍各自保留检索项，条纹布局相同的旗帜可用简称或彩色版区分。
 
 可按品牌名搜索 `Netflix`、`Antigravity`、`OpenAI`、`Codex`、`Rex`，也可分别输入 `naifei`、`fanzhongli`、`kaifangrengongzhineng`、`biancheng`、`bofangqi`。
 
