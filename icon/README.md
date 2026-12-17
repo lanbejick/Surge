@@ -1,0 +1,20 @@
+# Qure Light 全拼图标集
+
+将 [完整图标清单](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json) 或 [国家和地区清单](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-Countries.json) 的链接复制到图标库订阅入口。两份清单有重叠，任选一份即可。
+
+用不带声调的连续全拼检索，例如 `xianggang`、`meiguo`、`deguo`。文件名也保留了国家代码或原版图标名。部分品牌使用功能或类别的拼音作为检索词。
+
+| 文件夹 | 内容 | 数量 |
+| --- | --- | ---: |
+| Codes | 两字母简称 | 253 |
+| Flags | 白色镂空旗帜 | 253 |
+| Color | 彩色旗帜 | 253 |
+| Original | Qure Light 原图，另加检索词 | 319 |
+
+完整清单包含全部 1,078 条记录，原图与国家分类中有部分相同的素材。国家和地区清单包含 759 条记录。单色图标中的徽记做了简化，条纹布局相同的旗帜可用简称或彩色版区分。
+
+## 素材来源
+
+- [Koolson/Qure](https://github.com/Koolson/Qure) 的 [Qure Light 原版清单](https://github.com/Koolson/Qure/blob/master/Other/QureLight-All.json)。本目录是非官方扩展，仅供个人学习与交流，原图及商标权利归各自权利人所有，请遵守原项目的使用说明，勿用于商业用途或牟利。
+- 补充图标参照原版尺寸绘制，旗帜图形参考 [flag-icons](https://github.com/lipis/flag-icons)，附 [MIT 许可](flag-icons-LICENSE.txt)。
+- 国家与地区代码参考 ISO 3166-1，名称参考 [Unicode CLDR](https://github.com/unicode-org/cldr-json)，附 [Unicode 许可](CLDR-LICENSE.txt)。另收录 UK、EU、UN、XK。
