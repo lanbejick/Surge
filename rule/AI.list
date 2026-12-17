@@ -31,7 +31,15 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN,openaiapi-site.azureedge.net
 DOMAIN,openaicom.imgix.net
 
-# 语音与实时通信。保留 LiveKit 的指定子域，避免代理整个托管网络。
+# OpenAI 的 WorkOS 登录、跳转与页面资源。仅匹配官方列出的主机，避免接管其他租户的域名。
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,setup.workos.com
+DOMAIN,workos.imgix.net
+
+# 语音仅按域名分流。纯 IP 连接沿用后续规则，不添加语音 IP 清单或通用 UDP 端口规则。
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,turn.livekit.cloud
@@ -108,6 +116,11 @@ DOMAIN,eu-discoveryengine.googleapis.com
 DOMAIN,discoveryengine.mtls.googleapis.com
 DOMAIN,us-discoveryengine.mtls.googleapis.com
 DOMAIN,eu-discoveryengine.mtls.googleapis.com
+
+# Antigravity 企业身份联合登录和令牌交换。普通 Google OAuth 由下方已有规则覆盖。
+# 这两个主机也供其他 Google Cloud 客户端使用，按主机精确匹配。
+DOMAIN,auth.cloud.google
+DOMAIN,sts.googleapis.com
 
 # 保留已有 Google 登录和订阅路径。这些主机也可能被其他 Google 产品使用。
 DOMAIN,oauthaccountmanager.googleapis.com
