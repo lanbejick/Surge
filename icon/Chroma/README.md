@@ -16,7 +16,7 @@
 | --- | --- |
 | `Code-Chroma` | 渐变色底、镂空简称 |
 | `Flag-Chroma` | 渐变矩形旗，内部图案实色显示 |
-| `Square-Chroma` | 圆角方旗，保留 mini Color 风格的渐变与镂空 |
+| `Square-Chroma` | 圆角方旗，与矩形旗共用配色和渐变，旗面内部不透底 |
 | `Color.png` | 原色横旗，US 和 UM 使用补全星星的独立版本 |
 
 ![圆角方旗与原矩形旗对照](squares-preview.png)
@@ -27,7 +27,7 @@
 
 - [Microsoft 四格圆角图标](https://raw.githubusercontent.com/Orz-3/mini/master/Color/Microsoft.png) 来自 Orz-3 mini Color。图案等比缩放至 64 × 64 像素，保留原图的圆角、间距和渐变。
 
-- 方旗中有 18 枚按 [Orz-3 的 mini Color 原图](https://github.com/Orz-3/mini/tree/master/Color) 等比缩放并居中排版。GB 与 UK 共用英国旗，UM 与 US 共用美国旗。其余 233 个条目基于 [flag-icons 方形素材](https://github.com/lipis/flag-icons/tree/main/flags/1x1) 配色并适配圆角。
+- 253 枚方旗基于 [flag-icons 方形素材](https://github.com/lipis/flag-icons/tree/main/flags/1x1) 绘制，圆角样式参考 [Orz-3 mini Color](https://github.com/Orz-3/mini)。GB 与 UK 共用英国旗，UM 与 US 共用美国旗。
 - 图形、索引与全拼来自本仓库的 [Qure Light 扩展库](../README.md#素材来源)，原项目为 [Koolson/Qure](https://github.com/Koolson/Qure)。配色和渐变风格参考 [Orz-3/mini Color](https://github.com/Orz-3/mini)。
 - 旗帜以 [flag-icons](https://github.com/lipis/flag-icons) 为基础，部分线条及徽记为适应小尺寸显示作了简化。地区名称和代码沿用原库。参见 [flag-icons 许可](../flag-icons-LICENSE.txt)和 [CLDR 许可](../CLDR-LICENSE.txt)。
 - 部分品牌图形来自 [Lobe Icons](https://github.com/lobehub/lobe-icons) 和 [Rex](https://rexnow.tv/)。参见 [Lobe Icons 许可](../lobe-icons-LICENSE.txt)。
