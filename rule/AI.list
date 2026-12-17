@@ -128,30 +128,3 @@ DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN,subscriptionsfirstparty-pa.googleapis.com
 DOMAIN,identitytoolkit.googleapis.com
 DOMAIN-SUFFIX,accounts.google.com
-
-# Muse 网页、登录、API、应用跳转、预览和开发者平台
-# muse.ai 已覆盖 auth、api、applink、preview 和 platform，另一个域仅匹配实际使用的主机。
-DOMAIN-SUFFIX,muse.ai
-DOMAIN,production.museai.com
-DOMAIN,platform.museai.com
-DOMAIN,preview.museai.com
-DOMAIN,voice.museai.com
-
-# Muse 的工作区、实时通信和智能体。Meta 登录仅匹配 OIDC 入口，账号中心沿用普通分流。
-DOMAIN-SUFFIX,metaaivm.com
-DOMAIN,auth.meta.com
-DOMAIN,agent.meta.ai
-DOMAIN,ecto1.meta.ai
-DOMAIN,hatch.meta.ai
-DOMAIN,gateway.meta.ai
-DOMAIN,edge-chat.meta.ai
-DOMAIN,edge-chat-latest.meta.ai
-DOMAIN,shortwave.meta.ai
-
-# 只匹配 Muse 页面声明的用户内容与应用预览子域，不接管通用 CDN 或整个 workers.dev。
-DOMAIN-SUFFIX,h.metaaiusercontent.com
-DOMAIN-SUFFIX,s.metaaiusercontent.com
-DOMAIN-SUFFIX,cf.metaaiusercontent.com
-DOMAIN-SUFFIX,s.ecto1usercontent.com
-DOMAIN-SUFFIX,cf.ecto1usercontent.com
-DOMAIN-SUFFIX,meta-agents-apps.workers.dev
