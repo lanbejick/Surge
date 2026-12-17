@@ -2,19 +2,27 @@
 
 ![Qure Chroma 彩色图标预览](preview.png)
 
-[彩色图标订阅 · 294 个](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) 包含应用、品牌和策略图标。白色和彩色订阅均已移出旗帜和地区简称。
+[彩色图标订阅 · 578 个](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) 包含应用、品牌和策略图标。白色和彩色订阅均已移出旗帜和地区简称。
 
-搜索 `TikTok` 或 `bizhan` 可以看到每款图标的两种配色。输入 `TikTok-Gradient` 可找到青粉渐变版，输入 `bilibili-Pink` 可找到粉色版。
+## 青粉渐变 · Prism
+
+搜索 `Prism` 可查看 284 个青粉渐变图标。每种图形新增一个版本，原有 294 个图标的名称、地址和顺序保持不变。新图标沿用对应彩色版的轮廓、透明度和留白。
+
+例如，搜索 `Rex-Prism`、`Google_Search-Prism`、`Netflix-Wide-Prism` 或 `Codex-Prism` 可直接找到对应款。搜索 `TikTok-Gradient` 可以找到下图使用的青粉渐变参考款。
+
+![八个分组在深浅背景下的预览](prism-preview.png)
+
+搜索 `TikTok` 或 `bizhan` 还可以看到原版和其他配色。输入 `bilibili-Pink` 可找到粉色版。
 
 ## Codex 图标
 
-搜索 `Codex` 或 `biancheng` 可以找到两款。两款均为透明背景。原彩色版的终端符号镂空，官方渐变版保留蓝紫高光和白色终端符号。输入 `Codex-Official` 可单独找到官方渐变版。
+搜索 `Codex` 或 `biancheng` 可以找到三款透明底图标。原彩色版的终端符号镂空，官方渐变版保留蓝紫高光和白色终端符号。输入 `Codex-Official` 可单独找到官方渐变版。
 
 ![Codex 图标在深色与浅色背景下的对比](codex-preview.png)
 
 ## Rex 配色
 
-搜索 `Rex` 或 `bofangqi` 可找到 8 款图标。原版排在最前面，后面依次为海蓝、翡翠、琥珀、珊瑚、玫瑰、鸢尾和石墨。也可输入 `Rex-Jade` 等名称直接筛选。
+搜索 `Rex` 或 `bofangqi` 可找到 9 款图标。原版排在最前面，后面依次为海蓝、翡翠、琥珀、珊瑚、玫瑰、鸢尾、石墨和青粉渐变。也可输入 `Rex-Jade` 等名称直接筛选。
 
 ![Rex 八款图标在深色、浅色和渐变背景下的对比](rex-preview.png)
 

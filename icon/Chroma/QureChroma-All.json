@@ -1176,6 +1176,1142 @@
     {
       "name": "bofangqi-Rex-Graphite-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/c60056a7af7d9cdc4944aef1bc0c312babba134b/icon/Chroma/Brands/bofangqi-Rex-Graphite-Chroma.png"
+    },
+    {
+      "name": "qingwa-Frog-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/qingwa-Frog-Prism-Chroma.png"
+    },
+    {
+      "name": "heidong-Blackhole-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/heidong-Blackhole-Prism-Chroma.png"
+    },
+    {
+      "name": "biaoqian-TAG-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/biaoqian-TAG-Prism-Chroma.png"
+    },
+    {
+      "name": "zhuzi-Bamboo-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhuzi-Bamboo-Prism-Chroma.png"
+    },
+    {
+      "name": "mao-Cat-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/mao-Cat-Prism-Chroma.png"
+    },
+    {
+      "name": "lanmuda-Lambda-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lanmuda-Lambda-Prism-Chroma.png"
+    },
+    {
+      "name": "xiongmao-Panda-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xiongmao-Panda-Prism-Chroma.png"
+    },
+    {
+      "name": "anquanlianjie-jiami-SSL-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/anquanlianjie-jiami-SSL-Prism-Chroma.png"
+    },
+    {
+      "name": "lufei-Luffy-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lufei-Luffy-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Nfcloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Nfcloud-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Catnet-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Catnet-Prism-Chroma.png"
+    },
+    {
+      "name": "dianshi-5iTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianshi-5iTV-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-aaex-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-aaex-Prism-Chroma.png"
+    },
+    {
+      "name": "abeimadianshi-ribenwangluodianshi-AbemaTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/abeimadianshi-ribenwangluodianshi-AbemaTV-Prism-Chroma.png"
+    },
+    {
+      "name": "abeimadianshi-ribenwangluodianshi-AbemaTV_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/abeimadianshi-ribenwangluodianshi-AbemaTV_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "guanggaoheimingdan-guanggaolanjie-AdBlack-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guanggaoheimingdan-guanggaolanjie-AdBlack-Prism-Chroma.png"
+    },
+    {
+      "name": "guanggao-Advertising-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guanggao-Advertising-Prism-Chroma.png"
+    },
+    {
+      "name": "guanggaobaimingdan-AdWhite-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guanggaobaimingdan-AdWhite-Prism-Chroma.png"
+    },
+    {
+      "name": "wangluojiasu-AIA-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wangluojiasu-AIA-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Airport-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Airport-Prism-Chroma.png"
+    },
+    {
+      "name": "alibaba-Alibaba-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/alibaba-Alibaba-Prism-Chroma.png"
+    },
+    {
+      "name": "aliyun-Alibaba_Cloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/aliyun-Alibaba_Cloud-Prism-Chroma.png"
+    },
+    {
+      "name": "yingguodisipindao-All4-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingguodisipindao-All4-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-AmyTelecom-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-AmyTelecom-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-AmyTelecom_1-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-AmyTelecom_1-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Apol-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Apol-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguo-Apple-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguo-Apple-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguojianshen-Apple_Fitness+-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguojianshen-Apple_Fitness%2B-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguojianshen-Apple_Fitness-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguojianshen-Apple_Fitness-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguoyoujian-Apple_Mail-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguoyoujian-Apple_Mail-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguoyinle-Apple_Music-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguoyinle-Apple_Music-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguoxinwen-Apple_News-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguoxinwen-Apple_News-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguodianshi-Apple_TV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguodianshi-Apple_TV-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguodianshijia-Apple_TV_Plus-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguodianshijia-Apple_TV_Plus-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguogengxin-pingguoxitonggengxin-Apple_Update-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguogengxin-pingguoxitonggengxin-Apple_Update-Prism-Chroma.png"
+    },
+    {
+      "name": "yingyongshangdian-pingguoshangdian-pingguoyingyongshangdian-App_Store-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingyongshangdian-pingguoshangdian-pingguoyingyongshangdian-App_Store-Prism-Chroma.png"
+    },
+    {
+      "name": "diqu-quyu-Area-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/diqu-quyu-Area-Prism-Chroma.png"
+    },
+    {
+      "name": "fangzhou-ARK-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fangzhou-ARK-Prism-Chroma.png"
+    },
+    {
+      "name": "zidong-zidongxuanze-Auto-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zidong-zidongxuanze-Auto-Prism-Chroma.png"
+    },
+    {
+      "name": "keyong-guzhangzhuanyi-Available-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/keyong-guzhangzhuanyi-Available-Prism-Chroma.png"
+    },
+    {
+      "name": "keyong-guzhangzhuanyi-Available_Alt-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/keyong-guzhangzhuanyi-Available_Alt-Prism-Chroma.png"
+    },
+    {
+      "name": "yamaxunyun-AWS-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yamaxunyun-AWS-Prism-Chroma.png"
+    },
+    {
+      "name": "weiruanyun-Azure-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/weiruanyun-Azure-Prism-Chroma.png"
+    },
+    {
+      "name": "fanhui-huiguo-Back-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fanhui-huiguo-Back-Prism-Chroma.png"
+    },
+    {
+      "name": "bahamute-donghuafeng-Bahamut-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/bahamute-donghuafeng-Bahamut-Prism-Chroma.png"
+    },
+    {
+      "name": "baiduyun-baiduwangpan-Baidu_Cloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/baiduyun-baiduwangpan-Baidu_Cloud-Prism-Chroma.png"
+    },
+    {
+      "name": "yingguoguangbogongsi-BBC_iPlayer-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingguoguangbogongsi-BBC_iPlayer-Prism-Chroma.png"
+    },
+    {
+      "name": "ruanyinwangluo-BBTEC-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/ruanyinwangluo-BBTEC-Prism-Chroma.png"
+    },
+    {
+      "name": "bianjiewangguanxieyi-BGP-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/bianjiewangguanxieyi-BGP-Prism-Chroma.png"
+    },
+    {
+      "name": "bilibili-bizhan-bilibili-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/bilibili-bizhan-bilibili-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Blinkload-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Blinkload-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Blinkload_B-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Blinkload_B-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Blinkload_SS-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Blinkload_SS-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Blinkload_V2Ray-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Blinkload_V2Ray-Prism-Chroma.png"
+    },
+    {
+      "name": "tushu-Bookpedia-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tushu-Bookpedia-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-BosLife-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-BosLife-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-BosLife_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-BosLife_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "jiqiren-Bot-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jiqiren-Bot-Prism-Chroma.png"
+    },
+    {
+      "name": "raoguo-panglu-Bypass-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/raoguo-panglu-Bypass-Prism-Chroma.png"
+    },
+    {
+      "name": "mao-CCCAT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/mao-CCCAT-Prism-Chroma.png"
+    },
+    {
+      "name": "mao-CCCAT_C-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/mao-CCCAT_C-Prism-Chroma.png"
+    },
+    {
+      "name": "fengwowangluo-yidongwangluo-Cellular-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fengwowangluo-yidongwangluo-Cellular-Prism-Chroma.png"
+    },
+    {
+      "name": "yunqiyewang-CEN-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yunqiyewang-CEN-Prism-Chroma.png"
+    },
+    {
+      "name": "zhongguoditu-China_Map-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhongguoditu-China_Map-Prism-Chroma.png"
+    },
+    {
+      "name": "zhongguodianxin-dianxin-China_Telecom-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhongguodianxin-dianxin-China_Telecom-Prism-Chroma.png"
+    },
+    {
+      "name": "zhongguoliantong-liantong-China_Unicom-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhongguoliantong-liantong-China_Unicom-Prism-Chroma.png"
+    },
+    {
+      "name": "zhonghuadianxin-CHT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhonghuadianxin-CHT-Prism-Chroma.png"
+    },
+    {
+      "name": "yunduo-youxuan-Cloudflare-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yunduo-youxuan-Cloudflare-Prism-Chroma.png"
+    },
+    {
+      "name": "zhongguoyidongguoji-zhongguoyidong-yidong-CMI-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhongguoyidongguoji-zhongguoyidong-yidong-CMI-Prism-Chroma.png"
+    },
+    {
+      "name": "dianxinjingpinwang-CN2-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianxinjingpinwang-CN2-Prism-Chroma.png"
+    },
+    {
+      "name": "dianxinjingpinwang-CN2_GIA-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianxinjingpinwang-CN2_GIA-Prism-Chroma.png"
+    },
+    {
+      "name": "dianxinjingpinwang-CN2_GT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianxinjingpinwang-CN2_GT-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-CONAIR-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-CONAIR-Prism-Chroma.png"
+    },
+    {
+      "name": "fanqiang-kuaqiang-CrossWall-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fanqiang-kuaqiang-CrossWall-Prism-Chroma.png"
+    },
+    {
+      "name": "aomendianxun-CTM-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/aomendianxun-CTM-Prism-Chroma.png"
+    },
+    {
+      "name": "yueyu-Cydia-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yueyu-Cydia-Prism-Chroma.png"
+    },
+    {
+      "name": "richang-meiri-Daily-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/richang-meiri-Daily-Prism-Chroma.png"
+    },
+    {
+      "name": "tiyuzhibo-DAZN-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tiyuzhibo-DAZN-Prism-Chroma.png"
+    },
+    {
+      "name": "dizeyinle-deezer-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dizeyinle-deezer-Prism-Chroma.png"
+    },
+    {
+      "name": "dizeyinle-deezer_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dizeyinle-deezer_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "konglong-Dinosaur-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/konglong-Dinosaur-Prism-Chroma.png"
+    },
+    {
+      "name": "zhilian-Direct-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhilian-Direct-Prism-Chroma.png"
+    },
+    {
+      "name": "tansuopindao-tansuo-discovery+-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tansuopindao-tansuo-discovery%2B-Prism-Chroma.png"
+    },
+    {
+      "name": "dishini-dishinijia-Disney+-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dishini-dishinijia-Disney%2B-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Dler-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Dler-Prism-Chroma.png"
+    },
+    {
+      "name": "fuwuqi-DMIT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fuwuqi-DMIT-Prism-Chroma.png"
+    },
+    {
+      "name": "guonei-zhongguodalu-Domestic-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guonei-zhongguodalu-Domestic-Prism-Chroma.png"
+    },
+    {
+      "name": "guoneimeiti-guoneiliumeiti-DomesticMedia-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guoneimeiti-guoneiliumeiti-DomesticMedia-Prism-Chroma.png"
+    },
+    {
+      "name": "xiazai-Download-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xiazai-Download-Prism-Chroma.png"
+    },
+    {
+      "name": "zuantou-dianzuan-Drill-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zuantou-dianzuan-Drill-Prism-Chroma.png"
+    },
+    {
+      "name": "meitiku-yingyin-Emby-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/meitiku-yingyin-Emby-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangdianshi-encoreTVB-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangdianshi-encoreTVB-Prism-Chroma.png"
+    },
+    {
+      "name": "tiyupindao-ESPN+-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tiyupindao-ESPN%2B-Prism-Chroma.png"
+    },
+    {
+      "name": "lianshu-mianshu-Facebook-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lianshu-mianshu-Facebook-Prism-Chroma.png"
+    },
+    {
+      "name": "guolv-guolvqi-Filter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guolv-guolvqi-Filter-Prism-Chroma.png"
+    },
+    {
+      "name": "zuizhong-doudi-zuizhongpipei-Final-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zuizhong-doudi-zuizhongpipei-Final-Prism-Chroma.png"
+    },
+    {
+      "name": "chazhao-pingguochazhao-Find_My-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/chazhao-pingguochazhao-Find_My-Prism-Chroma.png"
+    },
+    {
+      "name": "huolieniao-Flamingo-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/huolieniao-Flamingo-Prism-Chroma.png"
+    },
+    {
+      "name": "guowaimeiti-guowailiumeiti-haiwaimeiti-haiwailiumeiti-ForeignMedia-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guowaimeiti-guowailiumeiti-haiwaimeiti-haiwailiumeiti-ForeignMedia-Prism-Chroma.png"
+    },
+    {
+      "name": "fukesi-huli-FOX-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fukesi-huli-FOX-Prism-Chroma.png"
+    },
+    {
+      "name": "yingyin-friDay-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingyin-friDay-Prism-Chroma.png"
+    },
+    {
+      "name": "tiyudianshi-fuboTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tiyudianshi-fuboTV-Prism-Chroma.png"
+    },
+    {
+      "name": "yunfuwu-G-Core_Labs-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yunfuwu-G-Core_Labs-Prism-Chroma.png"
+    },
+    {
+      "name": "youxi-Game-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youxi-Game-Prism-Chroma.png"
+    },
+    {
+      "name": "gugeyun-GCP-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/gugeyun-GCP-Prism-Chroma.png"
+    },
+    {
+      "name": "jingpinwang-GIA-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jingpinwang-GIA-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-GLaDOS-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-GLaDOS-Prism-Chroma.png"
+    },
+    {
+      "name": "quanqiu-quanju-Global-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/quanqiu-quanju-Global-Prism-Chroma.png"
+    },
+    {
+      "name": "quanqiumeiti-quanqiuliumeiti-guojimeiti-GlobalMedia-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/quanqiumeiti-quanqiuliumeiti-guojimeiti-GlobalMedia-Prism-Chroma.png"
+    },
+    {
+      "name": "guge-Google-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guge-Google-Prism-Chroma.png"
+    },
+    {
+      "name": "gugewangpan-gugeyunduanyingpan-Google_Drive-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/gugewangpan-gugeyunduanyingpan-Google_Drive-Prism-Chroma.png"
+    },
+    {
+      "name": "gugeyijianjiangli-gugewenjuan-Google_Opinion_Rewards-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/gugeyijianjiangli-gugewenjuan-Google_Opinion_Rewards-Prism-Chroma.png"
+    },
+    {
+      "name": "gugesousuo-Google_Search-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/gugesousuo-Google_Search-Prism-Chroma.png"
+    },
+    {
+      "name": "guojiwangluo-GT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guojiwangluo-GT-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-GuGuEX-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-GuGuEX-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-GuGuEX_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-GuGuEX_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "jiatingyingyuan-HBO-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jiatingyingyuan-HBO-Prism-Chroma.png"
+    },
+    {
+      "name": "jiatingyingyuan-HBO_Max-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jiatingyingyuan-HBO_Max-Prism-Chroma.png"
+    },
+    {
+      "name": "aixin-xinxing-Heart-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/aixin-xinxing-Heart-Prism-Chroma.png"
+    },
+    {
+      "name": "gouwu-Heureka-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/gouwu-Heureka-Prism-Chroma.png"
+    },
+    {
+      "name": "hejihuanqiudianxun-HGC-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/hejihuanqiudianxun-HGC-Prism-Chroma.png"
+    },
+    {
+      "name": "jiechi-Hijacking-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jiechi-Hijacking-Prism-Chroma.png"
+    },
+    {
+      "name": "zhonghuadianxin-HiNet-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhonghuadianxin-HiNet-Prism-Chroma.png"
+    },
+    {
+      "name": "haitun-hitun-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/haitun-hitun-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangkuanpin-HKBN-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangkuanpin-HKBN-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangmeiti-gangaotaimeiti-gangtaimeiti-gangaotailiumeiti-HKMTMedia-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangmeiti-gangaotaimeiti-gangtaimeiti-gangaotailiumeiti-HKMTMedia-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangdianxun-HKT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangdianxun-HKT-Prism-Chroma.png"
+    },
+    {
+      "name": "hulu-Hulu-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/hulu-Hulu-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguoyun-iCloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguoyun-iCloud-Prism-Chroma.png"
+    },
+    {
+      "name": "guojiyitaiwangzhuanxian-zhuanxian-IEPL-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guojiyitaiwangzhuanxian-zhuanxian-IEPL-Prism-Chroma.png"
+    },
+    {
+      "name": "ribenhulianwang-IIJ-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/ribenhulianwang-IIJ-Prism-Chroma.png"
+    },
+    {
+      "name": "xuniruqin-Ingress-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xuniruqin-Ingress-Prism-Chroma.png"
+    },
+    {
+      "name": "zhaopianqiang-Instagram-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhaopianqiang-Instagram-Prism-Chroma.png"
+    },
+    {
+      "name": "guojizhuanxian-zhuanxian-IPLC-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/guojizhuanxian-zhuanxian-IPLC-Prism-Chroma.png"
+    },
+    {
+      "name": "aiqiyi-bilibili-iQIYI&bilibili-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/aiqiyi-bilibili-iQIYI%26bilibili-Prism-Chroma.png"
+    },
+    {
+      "name": "aiqiyi-iQIYI-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/aiqiyi-iQIYI-Prism-Chroma.png"
+    },
+    {
+      "name": "yingguodulidianshitai-ITV_Hub-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingguodulidianshitai-ITV_Hub-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-JIYOU-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-JIYOU-Prism-Chroma.png"
+    },
+    {
+      "name": "yinle-JOOX-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yinle-JOOX-Prism-Chroma.png"
+    },
+    {
+      "name": "yinle-JOOX_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yinle-JOOX_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "yinle-KKBOX-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yinle-KKBOX-Prism-Chroma.png"
+    },
+    {
+      "name": "dianshi-KKTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianshi-KKTV-Prism-Chroma.png"
+    },
+    {
+      "name": "hanguodianxin-KT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/hanguodianxin-KT-Prism-Chroma.png"
+    },
+    {
+      "name": "shiyanshi-Lab-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/shiyanshi-Lab-Prism-Chroma.png"
+    },
+    {
+      "name": "yingxionglianmeng-League_of_Legends-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingxionglianmeng-League_of_Legends-Prism-Chroma.png"
+    },
+    {
+      "name": "lianwodianshi-LineTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lianwodianshi-LineTV-Prism-Chroma.png"
+    },
+    {
+      "name": "lianwodianshi-LineTV_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lianwodianshi-LineTV_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "lishi-dianshi-LiTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lishi-dianshi-LiTV-Prism-Chroma.png"
+    },
+    {
+      "name": "suo-jiasuo-Lock-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/suo-jiasuo-Lock-Prism-Chroma.png"
+    },
+    {
+      "name": "yingxionglianmeng-LOL-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingxionglianmeng-LOL-Prism-Chroma.png"
+    },
+    {
+      "name": "xunhuan-Loop-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xunhuan-Loop-Prism-Chroma.png"
+    },
+    {
+      "name": "mofa-Magic-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/mofa-Magic-Prism-Chroma.png"
+    },
+    {
+      "name": "youjian-youxiang-Mail-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youjian-youxiang-Mail-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-MAYING-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-MAYING-Prism-Chroma.png"
+    },
+    {
+      "name": "meiti-Media-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/meiti-Media-Prism-Chroma.png"
+    },
+    {
+      "name": "weiruan-Microsoft-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/weiruan-Microsoft-Prism-Chroma.png"
+    },
+    {
+      "name": "laoshu-shubiao-Mouse-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/laoshu-shubiao-Mouse-Prism-Chroma.png"
+    },
+    {
+      "name": "yinle-Music-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yinle-Music-Prism-Chroma.png"
+    },
+    {
+      "name": "yinlezengqiang-Music_Enhance-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yinlezengqiang-Music_Enhance-Prism-Chroma.png"
+    },
+    {
+      "name": "yingguodiwupindao-My5-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingguodiwupindao-My5-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangdianshi-myTV_SUPER-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangdianshi-myTV_SUPER-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-N3RO-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-N3RO-Prism-Chroma.png"
+    },
+    {
+      "name": "meiguoquanguoguangbogongsi-NBC-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/meiguoquanguoguangbogongsi-NBC-Prism-Chroma.png"
+    },
+    {
+      "name": "wangyiyunyinle-wangyiyinle-Netease_Music-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wangyiyunyinle-wangyiyinle-Netease_Music-Prism-Chroma.png"
+    },
+    {
+      "name": "wangyiyunyinlejiesuo-jiesuowangyiyunyinle-Netease_Music_Unlock-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wangyiyunyinlejiesuo-jiesuowangyiyunyinle-Netease_Music_Unlock-Prism-Chroma.png"
+    },
+    {
+      "name": "naifei-wangfei-Netflix-Wide-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/naifei-wangfei-Netflix-Wide-Prism-Chroma.png"
+    },
+    {
+      "name": "naifei-wangfei-Netflix_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/naifei-wangfei-Netflix_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "naixi-Nexitally-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/naixi-Nexitally-Prism-Chroma.png"
+    },
+    {
+      "name": "nike-donghua-niconico-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/nike-donghua-niconico-Prism-Chroma.png"
+    },
+    {
+      "name": "nike-donghua-niconico_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/nike-donghua-niconico_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "biji-Notion-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/biji-Notion-Prism-Chroma.png"
+    },
+    {
+      "name": "ribendianbaodianhua-NTT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/ribendianbaodianhua-NTT-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-Null_Nation-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-Null_Nation-Prism-Chroma.png"
+    },
+    {
+      "name": "caihongmao-NyanCat-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/caihongmao-NyanCat-Prism-Chroma.png"
+    },
+    {
+      "name": "weiruanwangpan-weiruanyunpan-OneDrive-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/weiruanwangpan-weiruanyunpan-OneDrive-Prism-Chroma.png"
+    },
+    {
+      "name": "jiaguwen-Oracle-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jiaguwen-Oracle-Prism-Chroma.png"
+    },
+    {
+      "name": "niu-Ox-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/niu-Ox-Prism-Chroma.png"
+    },
+    {
+      "name": "panduola-Pandora-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/panduola-Pandora-Prism-Chroma.png"
+    },
+    {
+      "name": "beibao-PayPal-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/beibao-PayPal-Prism-Chroma.png"
+    },
+    {
+      "name": "meiguogonggongguangbo-PBS-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/meiguogonggongguangbo-PBS-Prism-Chroma.png"
+    },
+    {
+      "name": "dianxunyingke-PCCW-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianxunyingke-PCCW-Prism-Chroma.png"
+    },
+    {
+      "name": "kongque-Peacock-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/kongque-Peacock-Prism-Chroma.png"
+    },
+    {
+      "name": "kongque-Peacock_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/kongque-Peacock_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "kongque-Peacock_P-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/kongque-Peacock_P-Prism-Chroma.png"
+    },
+    {
+      "name": "zhu-Pig-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhu-Pig-Prism-Chroma.png"
+    },
+    {
+      "name": "chengrenshipin-Pornhub-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/chengrenshipin-Pornhub-Prism-Chroma.png"
+    },
+    {
+      "name": "youxiang-youtong-PostBox-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youxiang-youtong-PostBox-Prism-Chroma.png"
+    },
+    {
+      "name": "youxiang-youtong-PostBox_Alt-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youxiang-youtong-PostBox_Alt-Prism-Chroma.png"
+    },
+    {
+      "name": "yamaxunshipin-yamaxun-Prime_Video-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yamaxunshipin-yamaxun-Prime_Video-Prism-Chroma.png"
+    },
+    {
+      "name": "daili-Proxy-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/daili-Proxy-Prism-Chroma.png"
+    },
+    {
+      "name": "pintu-Puzzle-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pintu-Puzzle-Prism-Chroma.png"
+    },
+    {
+      "name": "qie-tengxun-QQ-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/qie-tengxun-QQ-Prism-Chroma.png"
+    },
+    {
+      "name": "quancha-Quantumult_X-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/quancha-Quantumult_X-Prism-Chroma.png"
+    },
+    {
+      "name": "tubiaoku-Qure-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tubiaoku-Qure-Prism-Chroma.png"
+    },
+    {
+      "name": "jujue-lanjie-Reject-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jujue-lanjie-Reject-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-rix-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-rix-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-rixcloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-rixcloud-Prism-Chroma.png"
+    },
+    {
+      "name": "huojian-Rocket-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/huojian-Rocket-Prism-Chroma.png"
+    },
+    {
+      "name": "lunxun-fuzaijunheng-Round_Robin-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lunxun-fuzaijunheng-Round_Robin-Prism-Chroma.png"
+    },
+    {
+      "name": "lunxun-fuzaijunheng-Round_Robin_Alt-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lunxun-fuzaijunheng-Round_Robin_Alt-Prism-Chroma.png"
+    },
+    {
+      "name": "fuwuqi-Server-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fuwuqi-Server-Prism-Chroma.png"
+    },
+    {
+      "name": "pingguoyuyinzhushou-yuyinzhushou-Siri-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/pingguoyuyinzhushou-yuyinzhushou-Siri-Prism-Chroma.png"
+    },
+    {
+      "name": "hanguotongxinpinpai-SK-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/hanguotongxinpinpai-SK-Prism-Chroma.png"
+    },
+    {
+      "name": "dianshi-Sling_TV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianshi-Sling_TV-Prism-Chroma.png"
+    },
+    {
+      "name": "ruanyin-SoftBank-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/ruanyin-SoftBank-Prism-Chroma.png"
+    },
+    {
+      "name": "ruanyin-SoftBank_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/ruanyin-SoftBank_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "huohua-Spark-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/huohua-Spark-Prism-Chroma.png"
+    },
+    {
+      "name": "cesu-wangsuceshi-Speedtest-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/cesu-wangsuceshi-Speedtest-Prism-Chroma.png"
+    },
+    {
+      "name": "shengtian-yinle-Spotify-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/shengtian-yinle-Spotify-Prism-Chroma.png"
+    },
+    {
+      "name": "yingsuo-SS-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingsuo-SS-Prism-Chroma.png"
+    },
+    {
+      "name": "wuxianwangluomingcheng-SSID-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wuxianwangluomingcheng-SSID-Prism-Chroma.png"
+    },
+    {
+      "name": "wuxianwangluomingcheng-SSID_Alt-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wuxianwangluomingcheng-SSID_Alt-Prism-Chroma.png"
+    },
+    {
+      "name": "yingsuo-SSR-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingsuo-SSR-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-ssrcloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-ssrcloud-Prism-Chroma.png"
+    },
+    {
+      "name": "yingsuo-SSR_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingsuo-SSR_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "yingsuo-SS_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yingsuo-SS_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "duizhan-Stack-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/duizhan-Stack-Prism-Chroma.png"
+    },
+    {
+      "name": "xingxing-wujiaoxing-shoucang-Star-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xingxing-wujiaoxing-shoucang-Star-Prism-Chroma.png"
+    },
+    {
+      "name": "jingtai-Static-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jingtai-Static-Prism-Chroma.png"
+    },
+    {
+      "name": "jingtai-Static_Alt-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jingtai-Static_Alt-Prism-Chroma.png"
+    },
+    {
+      "name": "liumeiti-Streaming-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/liumeiti-Streaming-Prism-Chroma.png"
+    },
+    {
+      "name": "zhongguoliumeiti-guoneiliumeiti-StreamingCN-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/zhongguoliumeiti-guoneiliumeiti-StreamingCN-Prism-Chroma.png"
+    },
+    {
+      "name": "liumeiti-StreamingSE-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/liumeiti-StreamingSE-Prism-Chroma.png"
+    },
+    {
+      "name": "taobao-Taobao-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/taobao-Taobao-Prism-Chroma.png"
+    },
+    {
+      "name": "dianbao-zhifeiji-Telegram-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianbao-zhifeiji-Telegram-Prism-Chroma.png"
+    },
+    {
+      "name": "dianbao-zhifeiji-Telegram_X-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dianbao-zhifeiji-Telegram_X-Prism-Chroma.png"
+    },
+    {
+      "name": "tengxunyun-Tencent_Cloud-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tengxunyun-Tencent_Cloud-Prism-Chroma.png"
+    },
+    {
+      "name": "ceshifeixing-pingguoceshi-TestFlight-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/ceshifeixing-pingguoceshi-TestFlight-Prism-Chroma.png"
+    },
+    {
+      "name": "chaoxiyinle-TIDAL-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/chaoxiyinle-TIDAL-Prism-Chroma.png"
+    },
+    {
+      "name": "douyin-guojibandouyin-TikTok-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/douyin-guojibandouyin-TikTok-Prism-Chroma.png"
+    },
+    {
+      "name": "muma-Trojan-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/muma-Trojan-Prism-Chroma.png"
+    },
+    {
+      "name": "muma-Trojan_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/muma-Trojan_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangwuxiandianshi-wuxiandianshi-TVB-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangwuxiandianshi-wuxiandianshi-TVB-Prism-Chroma.png"
+    },
+    {
+      "name": "youxizhibo-Twitch-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youxizhibo-Twitch-Prism-Chroma.png"
+    },
+    {
+      "name": "tuite-Twitter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tuite-Twitter-Prism-Chroma.png"
+    },
+    {
+      "name": "fuzaijunheng-ULB-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fuzaijunheng-ULB-Prism-Chroma.png"
+    },
+    {
+      "name": "fuzaijunheng-ULB_Alt-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fuzaijunheng-ULB_Alt-Prism-Chroma.png"
+    },
+    {
+      "name": "meiguoditu-United_States_Map-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/meiguoditu-United_States_Map-Prism-Chroma.png"
+    },
+    {
+      "name": "jiesuo-Unlock-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jiesuo-Unlock-Prism-Chroma.png"
+    },
+    {
+      "name": "shipin-Vimeo-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/shipin-Vimeo-Prism-Chroma.png"
+    },
+    {
+      "name": "huiyuan-VIP-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/huiyuan-VIP-Prism-Chroma.png"
+    },
+    {
+      "name": "xunizhuji-VirMach-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xunizhuji-VirMach-Prism-Chroma.png"
+    },
+    {
+      "name": "xunizhuji-VirMach_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xunizhuji-VirMach_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangdianshi-ViuTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangdianshi-ViuTV-Prism-Chroma.png"
+    },
+    {
+      "name": "dailixieyi-VMess-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dailixieyi-VMess-Prism-Chroma.png"
+    },
+    {
+      "name": "dailixieyi-VMess_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/dailixieyi-VMess_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-w8ves-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-w8ves-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-w8ves_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-w8ves_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "wangwang-Want_Want-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wangwang-Want_Want-Prism-Chroma.png"
+    },
+    {
+      "name": "wangwang-Want_Want_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wangwang-Want_Want_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "weixin-WeChat-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/weixin-WeChat-Prism-Chroma.png"
+    },
+    {
+      "name": "tengxunshipin-WeTV-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tengxunshipin-WeTV-Prism-Chroma.png"
+    },
+    {
+      "name": "tengxunshipin-WeTV_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/tengxunshipin-WeTV_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "wuxianwangluo-wuxian-WiFi-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wuxianwangluo-wuxian-WiFi-Prism-Chroma.png"
+    },
+    {
+      "name": "weiruanshichuang-shichuang-weiruan-Windows-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/weiruanshichuang-shichuang-weiruan-Windows-Prism-Chroma.png"
+    },
+    {
+      "name": "xianggangkuanpin-WTT-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/xianggangkuanpin-WTT-Prism-Chroma.png"
+    },
+    {
+      "name": "lingdianyibei-beilv-x0.1-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingdianyibei-beilv-x0.1-Prism-Chroma.png"
+    },
+    {
+      "name": "lingdianerbei-beilv-x0.2-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingdianerbei-beilv-x0.2-Prism-Chroma.png"
+    },
+    {
+      "name": "lingdiansanbei-beilv-x0.3-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingdiansanbei-beilv-x0.3-Prism-Chroma.png"
+    },
+    {
+      "name": "lingdiansibei-beilv-x0.4-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingdiansibei-beilv-x0.4-Prism-Chroma.png"
+    },
+    {
+      "name": "lingdianwubei-beilv-x0.5-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingdianwubei-beilv-x0.5-Prism-Chroma.png"
+    },
+    {
+      "name": "lingdianqibei-beilv-x0.7-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingdianqibei-beilv-x0.7-Prism-Chroma.png"
+    },
+    {
+      "name": "lingbei-beilv-x0-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/lingbei-beilv-x0-Prism-Chroma.png"
+    },
+    {
+      "name": "yidianlingbei-beilv-x1.0-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yidianlingbei-beilv-x1.0-Prism-Chroma.png"
+    },
+    {
+      "name": "yibei-beilv-x1-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yibei-beilv-x1-Prism-Chroma.png"
+    },
+    {
+      "name": "erdianlingbei-beilv-x2.0-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/erdianlingbei-beilv-x2.0-Prism-Chroma.png"
+    },
+    {
+      "name": "erbei-beilv-x2-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/erbei-beilv-x2-Prism-Chroma.png"
+    },
+    {
+      "name": "sandianlingbei-beilv-x3.0-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/sandianlingbei-beilv-x3.0-Prism-Chroma.png"
+    },
+    {
+      "name": "sanbei-beilv-x3-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/sanbei-beilv-x3-Prism-Chroma.png"
+    },
+    {
+      "name": "sidianlingbei-beilv-x4.0-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/sidianlingbei-beilv-x4.0-Prism-Chroma.png"
+    },
+    {
+      "name": "wudianlingbei-beilv-x5.0-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/wudianlingbei-beilv-x5.0-Prism-Chroma.png"
+    },
+    {
+      "name": "yahu-Yahoo-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yahu-Yahoo-Prism-Chroma.png"
+    },
+    {
+      "name": "yahu-Yahoo_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/yahu-Yahoo_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "youguan-youtu-YouTube-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youguan-youtu-YouTube-Prism-Chroma.png"
+    },
+    {
+      "name": "youguan-youtu-YouTube_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youguan-youtu-YouTube_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "youguanyinle-youtuyinle-YouTube_Music-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/youguanyinle-youtuyinle-YouTube_Music-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-YoYu-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-YoYu-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-YoYu_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-YoYu_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-YTOO-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-YTOO-Prism-Chroma.png"
+    },
+    {
+      "name": "jichang-YTOO_Letter-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/jichang-YTOO_Letter-Prism-Chroma.png"
+    },
+    {
+      "name": "fanzhongli-fanyinli-Google-Antigravity-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/fanzhongli-fanyinli-Google-Antigravity-Prism-Chroma.png"
+    },
+    {
+      "name": "kaifangrengongzhineng-OpenAI-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/kaifangrengongzhineng-OpenAI-Prism-Chroma.png"
+    },
+    {
+      "name": "biancheng-Codex-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/biancheng-Codex-Prism-Chroma.png"
+    },
+    {
+      "name": "bofangqi-Rex-Prism-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/e31e8d39546e9ea80f91364b6ef436c4fbbd031b/icon/Chroma/Prism/bofangqi-Rex-Prism-Chroma.png"
     }
   ]
 }
