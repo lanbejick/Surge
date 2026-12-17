@@ -6,11 +6,13 @@
 
 | 订阅 | 数量 | 内容 |
 | --- | ---: | --- |
-| [完整版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) | 1,296 | 地区、品牌、应用及策略图标 |
+| [完整版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) | 1,298 | 地区、品牌、应用及策略图标 |
 | [国家和地区版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json) | 1,012 | 253 个地区条目，每个有四种样式 |
 | [仅方旗](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Squares.json) | 253 | 圆角方旗 |
 
-沿用 [Qure Light](../README.md) 的地区顺序和全拼检索词。试试输入 `xianggang`、`meiguo`、`deguo` 或 `Netflix`。地区图标可按后缀筛选。
+沿用 [Qure Light](../README.md) 的地区顺序和全拼检索词。试试输入 `xianggang`、`meiguo`、`deguo` 或 `Netflix`。在完整版中搜索 `TikTok` 或 `bizhan` 可以看到每款图标的两种配色。输入 `TikTok-Gradient` 可找到青粉渐变版，输入 `bilibili-Pink` 可找到粉色版。
+
+地区图标可按后缀筛选。
 
 | 检索词 | 样式 |
 | --- | --- |

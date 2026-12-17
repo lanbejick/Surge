@@ -1,6 +1,6 @@
 # Qure 全拼图标库
 
-选择喜欢的样式，将对应的链接复制到 Surge 图标库订阅入口。白色和阴影版各有 1,043 个图标，彩色版有 1,296 个。
+选择喜欢的样式，将对应的链接复制到 Surge 图标库订阅入口。白色和阴影版各有 1,043 个图标，彩色版有 1,298 个。
 
 1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　白色图标，适合深色背景
 2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　白色图标配浅阴影，地区简称用中灰字
