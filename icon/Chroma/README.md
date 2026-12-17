@@ -25,6 +25,8 @@
 
 ## 来源
 
+- [Microsoft 四格圆角图标](https://raw.githubusercontent.com/Orz-3/mini/master/Color/Microsoft.png) 来自 Orz-3 mini Color。图案等比缩放至 64 × 64 像素，保留原图的圆角、间距和渐变。
+
 - 方旗中有 18 枚按 [Orz-3 的 mini Color 原图](https://github.com/Orz-3/mini/tree/master/Color) 等比缩放并居中排版。GB 与 UK 共用英国旗，UM 与 US 共用美国旗。其余 233 个条目基于 [flag-icons 方形素材](https://github.com/lipis/flag-icons/tree/main/flags/1x1) 配色并适配圆角。
 - 图形、索引与全拼来自本仓库的 [Qure Light 扩展库](../README.md#素材来源)，原项目为 [Koolson/Qure](https://github.com/Koolson/Qure)。配色和渐变风格参考 [Orz-3/mini Color](https://github.com/Orz-3/mini)。
 - 旗帜以 [flag-icons](https://github.com/lipis/flag-icons) 为基础，部分线条及徽记为适应小尺寸显示作了简化。地区名称和代码沿用原库。参见 [flag-icons 许可](../flag-icons-LICENSE.txt)和 [CLDR 许可](../CLDR-LICENSE.txt)。
