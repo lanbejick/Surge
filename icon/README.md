@@ -1,37 +1,38 @@
 # Qure 全拼图标库
 
-选择喜欢的样式，将对应的链接复制到 Surge 图标库订阅入口。白色和阴影版各有 1,043 个图标，彩色版有 1,298 个。
+将需要的 JSON 链接复制到 Surge 图标库订阅入口。白色和彩色可以同时导入，国旗单独订阅一次即可。
 
-1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　白色图标，适合深色背景
-2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　白色图标配浅阴影，地区简称用中灰字
-3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　品牌配色、渐变简称、矩形旗和圆角方旗
+1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　284 个白色应用、品牌及策略图标，适合深色背景
+2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　1,043 个图标，保留浅阴影、地区简称和旗帜
+3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　286 个彩色应用、品牌及策略图标
+4. **[完整国旗 · Qure Flags](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureFlags-All.json)**　1,012 个图标，覆盖 253 个国家和地区条目，每个条目有四种旗帜
+
+已订阅白色或彩色的用户，刷新原订阅后即可移除其中的旗帜和地区简称。要保留旗帜，请添加「完整国旗」。已选用图标的图片地址保持不变。
+
+## 完整国旗
+
+![香港等地区的四种旗帜样式](flags-preview.png)
+
+按地区排列，依次为白色镂空旗、渐变矩形旗、圆角方旗、原色横旗。两套旧库共有的原色横旗只收录一次。地区代码保留在文件名中，方便检索，清单不包含两字母字标。
+
+用连续全拼搜索，例如 `xianggang`、`meiguo`、`deguo`。搜索 `HK-Square` 可以找到香港方旗。不同地区共用同一面旗帜时，仍可按各自的名称检索。
 
 <details>
-<summary>仅订阅国家和地区（白色和阴影版各 759 个，彩色版 1,012 个）</summary>
+<summary>旧版地区订阅与重复项说明</summary>
 
-[白色](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-Countries.json) · [阴影](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-Countries.json) · [彩色](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json)
+[白色地区版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-Countries.json)（506 个）、[彩色地区版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json)（759 个）和[仅方旗](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Squares.json)（253 个）均为「完整国旗」的子集。已添加「完整国旗」时，无需同时订阅这些清单。
 
-也可以[仅订阅 253 枚彩色方旗](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Squares.json)。完整版已包含对应的国家和地区图标，无需重复订阅。
+[阴影地区版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-Countries.json)（759 个）和阴影完整版保留原内容，与「完整国旗」有 253 面原色横旗重合。
 
 </details>
 
-## 搜索图标
-
-用不带声调的连续全拼检索，例如 `xianggang`、`meiguo`、`deguo`。文件名也保留了国家代码或原版图标名。部分品牌使用功能或类别的拼音作为检索词。
+## 搜索应用和品牌
 
 可按品牌名搜索 `Netflix`、`Antigravity`、`OpenAI`、`Codex`、`Rex`，也可分别输入 `naifei`、`fanzhongli`、`kaifangrengongzhineng`、`biancheng`、`bofangqi`。
 
-## 白色版文件说明
+## 文件说明
 
-| 文件夹 | 内容 | 数量 |
-| --- | --- | ---: |
-| Codes | 两字母简称 | 253 |
-| Flags | 白色镂空旗帜 | 253 |
-| Color | 彩色旗帜 | 253 |
-| Original | Qure Light 原图（仅统计清单收录项） | 279 |
-| Brands | Antigravity、OpenAI、Codex、Rex 和加宽的 Netflix N | 5 |
-
-完整清单包含 1,043 条记录。原版中与国家分类重复的 38 项和重复的 AIA 字标已从清单移除，原文件仍可通过旧链接使用。国家和地区清单包含 759 条记录。所有简称和单色旗均居中显示，外框为 72 × 52 像素。海地、圣马力诺、玻利维亚的单色徽记做了简化，圣赫勒拿彩色旗采用带盾徽的岛旗。不同地区仍各自保留检索项，条纹布局相同的旗帜可用简称或彩色版区分。
+白色版收录 Original 目录中的 279 个图标和 Brands 目录中的 5 个图标。彩色版另外提供渐变 TikTok 和粉色哔哩哔哩。旧图标文件保留，供已有配置继续使用。
 
 Netflix 的 N 在完整清单中采用 44 × 66 像素的加宽版，画布仍为 108 × 108。原版 N 保留在 Original 文件夹，NETFLIX 字标保持不变。
 

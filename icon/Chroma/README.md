@@ -2,28 +2,19 @@
 
 ![Qure Chroma 彩色图标预览](preview.png)
 
-在 Surge 图标库里添加下方任一 JSON 链接。完整版和国家地区版都已包含方旗，原有订阅刷新后即可搜索。
+[彩色图标订阅 · 286 个](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) 包含应用、品牌和策略图标。白色和彩色订阅均已移出旗帜和地区简称。
 
-| 订阅 | 数量 | 内容 |
-| --- | ---: | --- |
-| [完整版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) | 1,298 | 地区、品牌、应用及策略图标 |
-| [国家和地区版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json) | 1,012 | 253 个地区条目，每个有四种样式 |
-| [仅方旗](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Squares.json) | 253 | 圆角方旗 |
+搜索 `TikTok` 或 `bizhan` 可以看到每款图标的两种配色。输入 `TikTok-Gradient` 可找到青粉渐变版，输入 `bilibili-Pink` 可找到粉色版。
 
-沿用 [Qure Light](../README.md) 的地区顺序和全拼检索词。试试输入 `xianggang`、`meiguo`、`deguo` 或 `Netflix`。在完整版中搜索 `TikTok` 或 `bizhan` 可以看到每款图标的两种配色。输入 `TikTok-Gradient` 可找到青粉渐变版，输入 `bilibili-Pink` 可找到粉色版。
+## 国旗独立订阅
 
-地区图标可按后缀筛选。
+[完整国旗 · 1,012 个](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureFlags-All.json) 按地区排列。搜索 `xianggang` 可以看到香港的白色镂空旗、渐变矩形旗、圆角方旗和原色横旗。搜索 `HK-Square` 可直接找到方旗。
 
-| 检索词 | 样式 |
-| --- | --- |
-| `Code-Chroma` | 渐变色底、镂空简称 |
-| `Flag-Chroma` | 渐变矩形旗，内部图案实色显示 |
-| `Square-Chroma` | 圆角方旗，与矩形旗共用配色和渐变，旗面内部不透底 |
-| `Color.png` | 原色横旗，US 和 UM 使用补全星星的独立版本 |
+[原彩色地区版](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json) 保留 759 枚旗帜。[仅方旗](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Squares.json) 保留 253 枚圆角方旗。完整国旗已包含这两份清单中的图标。
 
-![圆角方旗与原矩形旗对照](squares-preview.png)
+![圆角方旗与矩形旗对照](squares-preview.png)
 
-图标均为 108 × 108 透明底 PNG。圆角方旗的图案为 64 × 64 像素，四周各留 22 像素。原矩形旗的图案仍为 72 × 52 像素。搜索 `xianggang` 可以同时找到香港的四种样式，搜索 `HK-Square` 可以直接找到方旗。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
+图标画布均为 108 × 108 像素，背景透明。圆角方旗的图案为 64 × 64 像素，四周各留 22 像素。矩形旗的图案为 72 × 52 像素。
 
 ## 来源
 
