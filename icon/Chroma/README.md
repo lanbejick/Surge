@@ -13,11 +13,11 @@
 
 | 检索词 | 样式 |
 | --- | --- |
-| `Code-Chroma` | 渐变色底、白色简称 |
+| `Code-Chroma` | 渐变色底、镂空简称 |
 | `Flag-Chroma` | 渐变旗帜，部分图案使用透明镂空 |
 | `Color.png` | 原色横旗，沿用原有文件 |
 
-图标均为 108 × 108 透明底 PNG，图案大小和留白与 Qure Light 对应图标一致。新版使用独立路径，导入后可在策略组中自行选择。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
+图标均为 108 × 108 透明底 PNG，每个像素的透明度与 Qure Light 对应图标一致，保留原有轮廓、镂空和留白。新版使用独立路径，导入后可在策略组中自行选择。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
 
 ## 来源
 
