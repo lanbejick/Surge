@@ -7,6 +7,8 @@
 # https://code.claude.com/docs/en/network-config
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
+# Claude Desktop 的实时预览使用 *.livepreview.claude.app，需覆盖独立的应用域名。
+DOMAIN-SUFFIX,claude.app
 DOMAIN-SUFFIX,claudeusercontent.com
 # MCP 客户端与交互内容使用各自的域名，按后缀覆盖动态子域。
 DOMAIN-SUFFIX,claudemcpclient.com
@@ -47,12 +49,9 @@ DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,turn.livekit.cloud
 
-# 仅保留原有共享服务中明确使用的主机。上层的广告和隐私拦截规则仍然优先。
-DOMAIN,js.stripe.com
-DOMAIN,js.intercomcdn.com
+# 仅保留这两个 Sentry 错误上报主机，通用支付、客服与监控脚本沿用后续规则。
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o33249.ingest.sentry.io
-DOMAIN,rum.browser-intake-datadoghq.com
 
 # Gemini 网页、移动端与内容预览
 DOMAIN-SUFFIX,gemini.google.com
@@ -76,11 +75,17 @@ DOMAIN,assistant.google.com
 # Gemini API / AI Studio
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,generativeai.google
-DOMAIN,aistudio.google.com
+DOMAIN-SUFFIX,aistudio.google.com
 DOMAIN-SUFFIX,aistudiocdn.com
 DOMAIN,makersuite.google.com
 DOMAIN,ai.google.dev
+# AI Studio 的接口和 WebChannel 分别使用 clients 与 clients6，只匹配指定主机。
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalicore-pa.clients6.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.googleapis.com
 
 # Vertex AI 全球、区域和双向 TLS 接口。区域名称通过连字符连接，后缀规则无法覆盖。
@@ -109,7 +114,6 @@ DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,cloudaicontent-pa.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,ide-ai.googleapis.com
-DOMAIN,idx.dev
 DOMAIN,businessaicode.googleapis.com
 DOMAIN,businessaicode.us.rep.googleapis.com
 DOMAIN,businessaicode.eu.rep.googleapis.com
