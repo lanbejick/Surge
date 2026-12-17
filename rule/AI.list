@@ -132,9 +132,7 @@ DOMAIN,eu-discoveryengine.mtls.googleapis.com
 DOMAIN,auth.cloud.google
 DOMAIN,sts.googleapis.com
 
-# 保留已有 Google 登录和订阅路径。这些主机也可能被其他 Google 产品使用。
-DOMAIN,oauthaccountmanager.googleapis.com
+# 保留 Antigravity 登录与令牌刷新使用的两个共享域名，其他应用访问它们也会命中本规则集。
+# Google 账号管理、订阅和 Firebase 身份验证接口交由主配置后续规则处理。
 DOMAIN-SUFFIX,oauth2.googleapis.com
-DOMAIN,subscriptionsfirstparty-pa.googleapis.com
-DOMAIN,identitytoolkit.googleapis.com
 DOMAIN-SUFFIX,accounts.google.com
