@@ -14,9 +14,6 @@ DOMAIN-SUFFIX,anthropic.com
 # Anthropic 托管的 Google Cloud 接口与下方 Vertex AI 的区域接口分别匹配。
 DOMAIN,claude.googleapis.com
 
-# Claude 登录使用 hCaptcha，资源子域会变化，按后缀匹配。其他网站的 hCaptcha 请求也会使用此策略。
-DOMAIN-SUFFIX,hcaptcha.com
-
 # ChatGPT / OpenAI API / Codex
 # chatgpt.com 同时覆盖 Codex 流式请求与网页 WebSocket，文件与静态资源单独匹配。
 # https://help.openai.com/en/articles/9247338
