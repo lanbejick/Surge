@@ -141,10 +141,9 @@ DOMAIN,platform.museai.com
 DOMAIN,preview.museai.com
 DOMAIN,voice.museai.com
 
-# Muse 的工作区、实时通信和智能体。Meta 账号登录和账号中心也用于其他产品，仅匹配这两个主机。
+# Muse 的工作区、实时通信和智能体。Meta 登录仅匹配 OIDC 入口，账号中心沿用普通分流。
 DOMAIN-SUFFIX,metaaivm.com
 DOMAIN,auth.meta.com
-DOMAIN,accountscenter.meta.com
 DOMAIN,agent.meta.ai
 DOMAIN,ecto1.meta.ai
 DOMAIN,hatch.meta.ai
