@@ -2,9 +2,15 @@
 
 ![Qure Chroma 彩色图标预览](preview.png)
 
-[彩色图标订阅 · 286 个](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) 包含应用、品牌和策略图标。白色和彩色订阅均已移出旗帜和地区简称。
+[彩色图标订阅 · 293 个](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json) 包含应用、品牌和策略图标。白色和彩色订阅均已移出旗帜和地区简称。
 
 搜索 `TikTok` 或 `bizhan` 可以看到每款图标的两种配色。输入 `TikTok-Gradient` 可找到青粉渐变版，输入 `bilibili-Pink` 可找到粉色版。
+
+## Rex 配色
+
+搜索 `Rex` 或 `bofangqi` 可找到 8 款图标。原版排在最前面，后面依次为海蓝、翡翠、琥珀、珊瑚、玫瑰、鸢尾和石墨。也可输入 `Rex-Jade` 等名称直接筛选。
+
+![Rex 八款图标在深色、浅色和渐变背景下的对比](rex-preview.png)
 
 ## 国旗独立订阅
 
