@@ -10,6 +10,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xianggang-HK-Flag-Chroma.png"
     },
     {
+      "name": "xianggang-HK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xianggang-HK-Square-Chroma.png"
+    },
+    {
       "name": "xianggang-HK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/xianggang-HK-Color.png"
     },
@@ -20,6 +24,10 @@
     {
       "name": "taiwan-TW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/taiwan-TW-Flag-Chroma.png"
+    },
+    {
+      "name": "taiwan-TW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/taiwan-TW-Square-Chroma.png"
     },
     {
       "name": "taiwan-TW-Color.png",
@@ -34,6 +42,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/riben-JP-Flag-Chroma.png"
     },
     {
+      "name": "riben-JP-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/riben-JP-Square-Chroma.png"
+    },
+    {
       "name": "riben-JP-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/riben-JP-Color.png"
     },
@@ -44,6 +56,10 @@
     {
       "name": "hanguo-KR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/hanguo-KR-Flag-Chroma.png"
+    },
+    {
+      "name": "hanguo-KR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/hanguo-KR-Square-Chroma.png"
     },
     {
       "name": "hanguo-KR-Color.png",
@@ -58,6 +74,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xinjiapo-SG-Flag-Chroma.png"
     },
     {
+      "name": "xinjiapo-SG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xinjiapo-SG-Square-Chroma.png"
+    },
+    {
       "name": "xinjiapo-SG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/xinjiapo-SG-Color.png"
     },
@@ -68,6 +88,10 @@
     {
       "name": "meiguo-US-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/meiguo-US-Flag-Chroma.png"
+    },
+    {
+      "name": "meiguo-US-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/meiguo-US-Square-Chroma.png"
     },
     {
       "name": "meiguo-US-Color.png",
@@ -82,6 +106,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yingguo-GB-Flag-Chroma.png"
     },
     {
+      "name": "yingguo-GB-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yingguo-GB-Square-Chroma.png"
+    },
+    {
       "name": "yingguo-GB-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yingguo-GB-Color.png"
     },
@@ -92,6 +120,10 @@
     {
       "name": "helan-NL-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/helan-NL-Flag-Chroma.png"
+    },
+    {
+      "name": "helan-NL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/helan-NL-Square-Chroma.png"
     },
     {
       "name": "helan-NL-Color.png",
@@ -106,6 +138,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yidali-IT-Flag-Chroma.png"
     },
     {
+      "name": "yidali-IT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yidali-IT-Square-Chroma.png"
+    },
+    {
       "name": "yidali-IT-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yidali-IT-Color.png"
     },
@@ -116,6 +152,10 @@
     {
       "name": "siluofake-SK-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/siluofake-SK-Flag-Chroma.png"
+    },
+    {
+      "name": "siluofake-SK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/siluofake-SK-Square-Chroma.png"
     },
     {
       "name": "siluofake-SK-Color.png",
@@ -130,6 +170,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jianpuzhai-jianbuzhai-KH-Flag-Chroma.png"
     },
     {
+      "name": "jianpuzhai-jianbuzhai-KH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jianpuzhai-jianbuzhai-KH-Square-Chroma.png"
+    },
+    {
       "name": "jianpuzhai-jianbuzhai-KH-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/jianpuzhai-jianbuzhai-KH-Color.png"
     },
@@ -140,6 +184,10 @@
     {
       "name": "yindu-IN-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yindu-IN-Flag-Chroma.png"
+    },
+    {
+      "name": "yindu-IN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yindu-IN-Square-Chroma.png"
     },
     {
       "name": "yindu-IN-Color.png",
@@ -154,6 +202,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tuerqi-TR-Flag-Chroma.png"
     },
     {
+      "name": "tuerqi-TR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tuerqi-TR-Square-Chroma.png"
+    },
+    {
       "name": "tuerqi-TR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/tuerqi-TR-Color.png"
     },
@@ -164,6 +216,10 @@
     {
       "name": "aomen-MO-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aomen-MO-Flag-Chroma.png"
+    },
+    {
+      "name": "aomen-MO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aomen-MO-Square-Chroma.png"
     },
     {
       "name": "aomen-MO-Color.png",
@@ -178,6 +234,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zhongguo-zhongguodalu-CN-Flag-Chroma.png"
     },
     {
+      "name": "zhongguo-zhongguodalu-CN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zhongguo-zhongguodalu-CN-Square-Chroma.png"
+    },
+    {
       "name": "zhongguo-zhongguodalu-CN-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/zhongguo-zhongguodalu-CN-Color.png"
     },
@@ -188,6 +248,10 @@
     {
       "name": "jianada-CA-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jianada-CA-Flag-Chroma.png"
+    },
+    {
+      "name": "jianada-CA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jianada-CA-Square-Chroma.png"
     },
     {
       "name": "jianada-CA-Color.png",
@@ -202,6 +266,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/deguo-DE-Flag-Chroma.png"
     },
     {
+      "name": "deguo-DE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/deguo-DE-Square-Chroma.png"
+    },
+    {
       "name": "deguo-DE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/deguo-DE-Color.png"
     },
@@ -212,6 +280,10 @@
     {
       "name": "faguo-FR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/faguo-FR-Flag-Chroma.png"
+    },
+    {
+      "name": "faguo-FR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/faguo-FR-Square-Chroma.png"
     },
     {
       "name": "faguo-FR-Color.png",
@@ -226,6 +298,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aodaliya-aozhou-AU-Flag-Chroma.png"
     },
     {
+      "name": "aodaliya-aozhou-AU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aodaliya-aozhou-AU-Square-Chroma.png"
+    },
+    {
       "name": "aodaliya-aozhou-AU-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/aodaliya-aozhou-AU-Color.png"
     },
@@ -236,6 +312,10 @@
     {
       "name": "eluosi-RU-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/eluosi-RU-Flag-Chroma.png"
+    },
+    {
+      "name": "eluosi-RU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/eluosi-RU-Square-Chroma.png"
     },
     {
       "name": "eluosi-RU-Color.png",
@@ -250,6 +330,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/malaixiya-malai-MY-Flag-Chroma.png"
     },
     {
+      "name": "malaixiya-malai-MY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/malaixiya-malai-MY-Square-Chroma.png"
+    },
+    {
       "name": "malaixiya-malai-MY-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/malaixiya-malai-MY-Color.png"
     },
@@ -260,6 +344,10 @@
     {
       "name": "taiguo-TH-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/taiguo-TH-Flag-Chroma.png"
+    },
+    {
+      "name": "taiguo-TH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/taiguo-TH-Square-Chroma.png"
     },
     {
       "name": "taiguo-TH-Color.png",
@@ -274,6 +362,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/feilvbin-feilubin-PH-Flag-Chroma.png"
     },
     {
+      "name": "feilvbin-feilubin-PH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/feilvbin-feilubin-PH-Square-Chroma.png"
+    },
+    {
       "name": "feilvbin-feilubin-PH-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/feilvbin-feilubin-PH-Color.png"
     },
@@ -284,6 +376,10 @@
     {
       "name": "fenlan-FI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fenlan-FI-Flag-Chroma.png"
+    },
+    {
+      "name": "fenlan-FI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fenlan-FI-Square-Chroma.png"
     },
     {
       "name": "fenlan-FI-Color.png",
@@ -298,6 +394,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/andaoer-AD-Flag-Chroma.png"
     },
     {
+      "name": "andaoer-AD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/andaoer-AD-Square-Chroma.png"
+    },
+    {
       "name": "andaoer-AD-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/andaoer-AD-Color.png"
     },
@@ -308,6 +408,10 @@
     {
       "name": "alabolianheqiuzhangguo-alianqiu-AE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/alabolianheqiuzhangguo-alianqiu-AE-Flag-Chroma.png"
+    },
+    {
+      "name": "alabolianheqiuzhangguo-alianqiu-AE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/alabolianheqiuzhangguo-alianqiu-AE-Square-Chroma.png"
     },
     {
       "name": "alabolianheqiuzhangguo-alianqiu-AE-Color.png",
@@ -322,6 +426,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/afuhan-AF-Flag-Chroma.png"
     },
     {
+      "name": "afuhan-AF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/afuhan-AF-Square-Chroma.png"
+    },
+    {
       "name": "afuhan-AF-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/afuhan-AF-Color.png"
     },
@@ -332,6 +440,10 @@
     {
       "name": "antiguahebabuda-AG-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/antiguahebabuda-AG-Flag-Chroma.png"
+    },
+    {
+      "name": "antiguahebabuda-AG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/antiguahebabuda-AG-Square-Chroma.png"
     },
     {
       "name": "antiguahebabuda-AG-Color.png",
@@ -346,6 +458,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/anguila-AI-Flag-Chroma.png"
     },
     {
+      "name": "anguila-AI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/anguila-AI-Square-Chroma.png"
+    },
+    {
       "name": "anguila-AI-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/anguila-AI-Color.png"
     },
@@ -356,6 +472,10 @@
     {
       "name": "aerbaniya-AL-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aerbaniya-AL-Flag-Chroma.png"
+    },
+    {
+      "name": "aerbaniya-AL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aerbaniya-AL-Square-Chroma.png"
     },
     {
       "name": "aerbaniya-AL-Color.png",
@@ -370,6 +490,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yameiniya-AM-Flag-Chroma.png"
     },
     {
+      "name": "yameiniya-AM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yameiniya-AM-Square-Chroma.png"
+    },
+    {
       "name": "yameiniya-AM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yameiniya-AM-Color.png"
     },
@@ -380,6 +504,10 @@
     {
       "name": "angela-AO-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/angela-AO-Flag-Chroma.png"
+    },
+    {
+      "name": "angela-AO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/angela-AO-Square-Chroma.png"
     },
     {
       "name": "angela-AO-Color.png",
@@ -394,6 +522,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nanjizhou-AQ-Flag-Chroma.png"
     },
     {
+      "name": "nanjizhou-AQ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nanjizhou-AQ-Square-Chroma.png"
+    },
+    {
       "name": "nanjizhou-AQ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/nanjizhou-AQ-Color.png"
     },
@@ -404,6 +536,10 @@
     {
       "name": "agenting-AR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/agenting-AR-Flag-Chroma.png"
+    },
+    {
+      "name": "agenting-AR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/agenting-AR-Square-Chroma.png"
     },
     {
       "name": "agenting-AR-Color.png",
@@ -418,6 +554,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/meishusamoya-AS-Flag-Chroma.png"
     },
     {
+      "name": "meishusamoya-AS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/meishusamoya-AS-Square-Chroma.png"
+    },
+    {
       "name": "meishusamoya-AS-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/meishusamoya-AS-Color.png"
     },
@@ -428,6 +568,10 @@
     {
       "name": "aodili-AT-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aodili-AT-Flag-Chroma.png"
+    },
+    {
+      "name": "aodili-AT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aodili-AT-Square-Chroma.png"
     },
     {
       "name": "aodili-AT-Color.png",
@@ -442,6 +586,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aluba-AW-Flag-Chroma.png"
     },
     {
+      "name": "aluba-AW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aluba-AW-Square-Chroma.png"
+    },
+    {
       "name": "aluba-AW-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/aluba-AW-Color.png"
     },
@@ -452,6 +600,10 @@
     {
       "name": "aolanqundao-AX-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aolanqundao-AX-Flag-Chroma.png"
+    },
+    {
+      "name": "aolanqundao-AX-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aolanqundao-AX-Square-Chroma.png"
     },
     {
       "name": "aolanqundao-AX-Color.png",
@@ -466,6 +618,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/asaibaijiang-AZ-Flag-Chroma.png"
     },
     {
+      "name": "asaibaijiang-AZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/asaibaijiang-AZ-Square-Chroma.png"
+    },
+    {
       "name": "asaibaijiang-AZ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/asaibaijiang-AZ-Color.png"
     },
@@ -476,6 +632,10 @@
     {
       "name": "bosiniyaheheisaigeweina-bohei-BA-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bosiniyaheheisaigeweina-bohei-BA-Flag-Chroma.png"
+    },
+    {
+      "name": "bosiniyaheheisaigeweina-bohei-BA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bosiniyaheheisaigeweina-bohei-BA-Square-Chroma.png"
     },
     {
       "name": "bosiniyaheheisaigeweina-bohei-BA-Color.png",
@@ -490,6 +650,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/babaduosi-BB-Flag-Chroma.png"
     },
     {
+      "name": "babaduosi-BB-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/babaduosi-BB-Square-Chroma.png"
+    },
+    {
       "name": "babaduosi-BB-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/babaduosi-BB-Color.png"
     },
@@ -500,6 +664,10 @@
     {
       "name": "mengjialaguo-BD-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mengjialaguo-BD-Flag-Chroma.png"
+    },
+    {
+      "name": "mengjialaguo-BD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mengjialaguo-BD-Square-Chroma.png"
     },
     {
       "name": "mengjialaguo-BD-Color.png",
@@ -514,6 +682,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bilishi-BE-Flag-Chroma.png"
     },
     {
+      "name": "bilishi-BE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bilishi-BE-Square-Chroma.png"
+    },
+    {
       "name": "bilishi-BE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/bilishi-BE-Color.png"
     },
@@ -524,6 +696,10 @@
     {
       "name": "bujinafasuo-BF-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bujinafasuo-BF-Flag-Chroma.png"
+    },
+    {
+      "name": "bujinafasuo-BF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bujinafasuo-BF-Square-Chroma.png"
     },
     {
       "name": "bujinafasuo-BF-Color.png",
@@ -538,6 +714,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/baojialiya-BG-Flag-Chroma.png"
     },
     {
+      "name": "baojialiya-BG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/baojialiya-BG-Square-Chroma.png"
+    },
+    {
       "name": "baojialiya-BG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/baojialiya-BG-Color.png"
     },
@@ -548,6 +728,10 @@
     {
       "name": "balin-BH-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/balin-BH-Flag-Chroma.png"
+    },
+    {
+      "name": "balin-BH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/balin-BH-Square-Chroma.png"
     },
     {
       "name": "balin-BH-Color.png",
@@ -562,6 +746,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bulongdi-BI-Flag-Chroma.png"
     },
     {
+      "name": "bulongdi-BI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bulongdi-BI-Square-Chroma.png"
+    },
+    {
       "name": "bulongdi-BI-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/bulongdi-BI-Color.png"
     },
@@ -572,6 +760,10 @@
     {
       "name": "beining-BJ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/beining-BJ-Flag-Chroma.png"
+    },
+    {
+      "name": "beining-BJ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/beining-BJ-Square-Chroma.png"
     },
     {
       "name": "beining-BJ-Color.png",
@@ -586,6 +778,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengbataileimi-BL-Flag-Chroma.png"
     },
     {
+      "name": "shengbataileimi-BL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengbataileimi-BL-Square-Chroma.png"
+    },
+    {
       "name": "shengbataileimi-BL-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shengbataileimi-BL-Color.png"
     },
@@ -596,6 +792,10 @@
     {
       "name": "baimuda-BM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/baimuda-BM-Flag-Chroma.png"
+    },
+    {
+      "name": "baimuda-BM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/baimuda-BM-Square-Chroma.png"
     },
     {
       "name": "baimuda-BM-Color.png",
@@ -610,6 +810,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/wenlai-BN-Flag-Chroma.png"
     },
     {
+      "name": "wenlai-BN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/wenlai-BN-Square-Chroma.png"
+    },
+    {
       "name": "wenlai-BN-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/wenlai-BN-Color.png"
     },
@@ -620,6 +824,10 @@
     {
       "name": "boliweiya-BO-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/boliweiya-BO-Flag-Chroma.png"
+    },
+    {
+      "name": "boliweiya-BO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/boliweiya-BO-Square-Chroma.png"
     },
     {
       "name": "boliweiya-BO-Color.png",
@@ -634,6 +842,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/heshujialeibiqu-BQ-Flag-Chroma.png"
     },
     {
+      "name": "heshujialeibiqu-BQ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/heshujialeibiqu-BQ-Square-Chroma.png"
+    },
+    {
       "name": "heshujialeibiqu-BQ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/heshujialeibiqu-BQ-Color.png"
     },
@@ -644,6 +856,10 @@
     {
       "name": "baxi-BR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/baxi-BR-Flag-Chroma.png"
+    },
+    {
+      "name": "baxi-BR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/baxi-BR-Square-Chroma.png"
     },
     {
       "name": "baxi-BR-Color.png",
@@ -658,6 +874,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bahama-BS-Flag-Chroma.png"
     },
     {
+      "name": "bahama-BS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bahama-BS-Square-Chroma.png"
+    },
+    {
       "name": "bahama-BS-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/0a886ffe6ef8759aae223bceffbd0ecd15585e2c/icon/Color/bahama-BS-Color.png"
     },
@@ -668,6 +888,10 @@
     {
       "name": "budan-BT-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/budan-BT-Flag-Chroma.png"
+    },
+    {
+      "name": "budan-BT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/budan-BT-Square-Chroma.png"
     },
     {
       "name": "budan-BT-Color.png",
@@ -682,6 +906,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/buweidao-BV-Flag-Chroma.png"
     },
     {
+      "name": "buweidao-BV-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/buweidao-BV-Square-Chroma.png"
+    },
+    {
       "name": "buweidao-BV-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/buweidao-BV-Color.png"
     },
@@ -692,6 +920,10 @@
     {
       "name": "bociwana-BW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bociwana-BW-Flag-Chroma.png"
+    },
+    {
+      "name": "bociwana-BW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bociwana-BW-Square-Chroma.png"
     },
     {
       "name": "bociwana-BW-Color.png",
@@ -706,6 +938,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/baieluosi-BY-Flag-Chroma.png"
     },
     {
+      "name": "baieluosi-BY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/baieluosi-BY-Square-Chroma.png"
+    },
+    {
       "name": "baieluosi-BY-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/baieluosi-BY-Color.png"
     },
@@ -716,6 +952,10 @@
     {
       "name": "bolizi-BZ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bolizi-BZ-Flag-Chroma.png"
+    },
+    {
+      "name": "bolizi-BZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bolizi-BZ-Square-Chroma.png"
     },
     {
       "name": "bolizi-BZ-Color.png",
@@ -730,6 +970,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kekesijilinqundao-CC-Flag-Chroma.png"
     },
     {
+      "name": "kekesijilinqundao-CC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kekesijilinqundao-CC-Square-Chroma.png"
+    },
+    {
       "name": "kekesijilinqundao-CC-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/kekesijilinqundao-CC-Color.png"
     },
@@ -740,6 +984,10 @@
     {
       "name": "gangguojin-CD-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gangguojin-CD-Flag-Chroma.png"
+    },
+    {
+      "name": "gangguojin-CD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gangguojin-CD-Square-Chroma.png"
     },
     {
       "name": "gangguojin-CD-Color.png",
@@ -754,6 +1002,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zhongfeigongheguo-CF-Flag-Chroma.png"
     },
     {
+      "name": "zhongfeigongheguo-CF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zhongfeigongheguo-CF-Square-Chroma.png"
+    },
+    {
       "name": "zhongfeigongheguo-CF-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/zhongfeigongheguo-CF-Color.png"
     },
@@ -764,6 +1016,10 @@
     {
       "name": "gangguobu-CG-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gangguobu-CG-Flag-Chroma.png"
+    },
+    {
+      "name": "gangguobu-CG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gangguobu-CG-Square-Chroma.png"
     },
     {
       "name": "gangguobu-CG-Color.png",
@@ -778,6 +1034,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/ruishi-CH-Flag-Chroma.png"
     },
     {
+      "name": "ruishi-CH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/ruishi-CH-Square-Chroma.png"
+    },
+    {
       "name": "ruishi-CH-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/ruishi-CH-Color.png"
     },
@@ -788,6 +1048,10 @@
     {
       "name": "ketediwa-CI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/ketediwa-CI-Flag-Chroma.png"
+    },
+    {
+      "name": "ketediwa-CI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/ketediwa-CI-Square-Chroma.png"
     },
     {
       "name": "ketediwa-CI-Color.png",
@@ -802,6 +1066,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kukequndao-CK-Flag-Chroma.png"
     },
     {
+      "name": "kukequndao-CK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kukequndao-CK-Square-Chroma.png"
+    },
+    {
       "name": "kukequndao-CK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/kukequndao-CK-Color.png"
     },
@@ -812,6 +1080,10 @@
     {
       "name": "zhili-CL-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zhili-CL-Flag-Chroma.png"
+    },
+    {
+      "name": "zhili-CL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zhili-CL-Square-Chroma.png"
     },
     {
       "name": "zhili-CL-Color.png",
@@ -826,6 +1098,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kamailong-CM-Flag-Chroma.png"
     },
     {
+      "name": "kamailong-CM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kamailong-CM-Square-Chroma.png"
+    },
+    {
       "name": "kamailong-CM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/kamailong-CM-Color.png"
     },
@@ -836,6 +1112,10 @@
     {
       "name": "gelunbiya-CO-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gelunbiya-CO-Flag-Chroma.png"
+    },
+    {
+      "name": "gelunbiya-CO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gelunbiya-CO-Square-Chroma.png"
     },
     {
       "name": "gelunbiya-CO-Color.png",
@@ -850,6 +1130,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gesidalijia-CR-Flag-Chroma.png"
     },
     {
+      "name": "gesidalijia-CR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gesidalijia-CR-Square-Chroma.png"
+    },
+    {
       "name": "gesidalijia-CR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/gesidalijia-CR-Color.png"
     },
@@ -860,6 +1144,10 @@
     {
       "name": "guba-CU-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/guba-CU-Flag-Chroma.png"
+    },
+    {
+      "name": "guba-CU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/guba-CU-Square-Chroma.png"
     },
     {
       "name": "guba-CU-Color.png",
@@ -874,6 +1162,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fodejiao-CV-Flag-Chroma.png"
     },
     {
+      "name": "fodejiao-CV-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fodejiao-CV-Square-Chroma.png"
+    },
+    {
       "name": "fodejiao-CV-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/fodejiao-CV-Color.png"
     },
@@ -884,6 +1176,10 @@
     {
       "name": "kulasuo-CW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kulasuo-CW-Flag-Chroma.png"
+    },
+    {
+      "name": "kulasuo-CW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kulasuo-CW-Square-Chroma.png"
     },
     {
       "name": "kulasuo-CW-Color.png",
@@ -898,6 +1194,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengdandao-CX-Flag-Chroma.png"
     },
     {
+      "name": "shengdandao-CX-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengdandao-CX-Square-Chroma.png"
+    },
+    {
       "name": "shengdandao-CX-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shengdandao-CX-Color.png"
     },
@@ -908,6 +1208,10 @@
     {
       "name": "saipulusi-CY-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/saipulusi-CY-Flag-Chroma.png"
+    },
+    {
+      "name": "saipulusi-CY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/saipulusi-CY-Square-Chroma.png"
     },
     {
       "name": "saipulusi-CY-Color.png",
@@ -922,6 +1226,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jieke-CZ-Flag-Chroma.png"
     },
     {
+      "name": "jieke-CZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jieke-CZ-Square-Chroma.png"
+    },
+    {
       "name": "jieke-CZ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/jieke-CZ-Color.png"
     },
@@ -932,6 +1240,10 @@
     {
       "name": "jibuti-DJ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jibuti-DJ-Flag-Chroma.png"
+    },
+    {
+      "name": "jibuti-DJ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jibuti-DJ-Square-Chroma.png"
     },
     {
       "name": "jibuti-DJ-Color.png",
@@ -946,6 +1258,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/danmai-DK-Flag-Chroma.png"
     },
     {
+      "name": "danmai-DK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/danmai-DK-Square-Chroma.png"
+    },
+    {
       "name": "danmai-DK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/danmai-DK-Color.png"
     },
@@ -956,6 +1272,10 @@
     {
       "name": "duominike-DM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/duominike-DM-Flag-Chroma.png"
+    },
+    {
+      "name": "duominike-DM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/duominike-DM-Square-Chroma.png"
     },
     {
       "name": "duominike-DM-Color.png",
@@ -970,6 +1290,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/duominijiagongheguo-DO-Flag-Chroma.png"
     },
     {
+      "name": "duominijiagongheguo-DO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/duominijiagongheguo-DO-Square-Chroma.png"
+    },
+    {
       "name": "duominijiagongheguo-DO-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/duominijiagongheguo-DO-Color.png"
     },
@@ -980,6 +1304,10 @@
     {
       "name": "aerjiliya-DZ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aerjiliya-DZ-Flag-Chroma.png"
+    },
+    {
+      "name": "aerjiliya-DZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aerjiliya-DZ-Square-Chroma.png"
     },
     {
       "name": "aerjiliya-DZ-Color.png",
@@ -994,6 +1322,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/eguaduoer-EC-Flag-Chroma.png"
     },
     {
+      "name": "eguaduoer-EC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/eguaduoer-EC-Square-Chroma.png"
+    },
+    {
       "name": "eguaduoer-EC-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/eguaduoer-EC-Color.png"
     },
@@ -1004,6 +1336,10 @@
     {
       "name": "aishaniya-EE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aishaniya-EE-Flag-Chroma.png"
+    },
+    {
+      "name": "aishaniya-EE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aishaniya-EE-Square-Chroma.png"
     },
     {
       "name": "aishaniya-EE-Color.png",
@@ -1018,6 +1354,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aiji-EG-Flag-Chroma.png"
     },
     {
+      "name": "aiji-EG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aiji-EG-Square-Chroma.png"
+    },
+    {
       "name": "aiji-EG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/aiji-EG-Color.png"
     },
@@ -1028,6 +1368,10 @@
     {
       "name": "xisahala-EH-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xisahala-EH-Flag-Chroma.png"
+    },
+    {
+      "name": "xisahala-EH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xisahala-EH-Square-Chroma.png"
     },
     {
       "name": "xisahala-EH-Color.png",
@@ -1042,6 +1386,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/eliteliya-ER-Flag-Chroma.png"
     },
     {
+      "name": "eliteliya-ER-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/eliteliya-ER-Square-Chroma.png"
+    },
+    {
       "name": "eliteliya-ER-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/eliteliya-ER-Color.png"
     },
@@ -1052,6 +1400,10 @@
     {
       "name": "xibanya-ES-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xibanya-ES-Flag-Chroma.png"
+    },
+    {
+      "name": "xibanya-ES-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xibanya-ES-Square-Chroma.png"
     },
     {
       "name": "xibanya-ES-Color.png",
@@ -1066,6 +1418,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aisaiebiya-ET-Flag-Chroma.png"
     },
     {
+      "name": "aisaiebiya-ET-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aisaiebiya-ET-Square-Chroma.png"
+    },
+    {
       "name": "aisaiebiya-ET-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/aisaiebiya-ET-Color.png"
     },
@@ -1076,6 +1432,10 @@
     {
       "name": "feiji-FJ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/feiji-FJ-Flag-Chroma.png"
+    },
+    {
+      "name": "feiji-FJ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/feiji-FJ-Square-Chroma.png"
     },
     {
       "name": "feiji-FJ-Color.png",
@@ -1090,6 +1450,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fukelanqundao-FK-Flag-Chroma.png"
     },
     {
+      "name": "fukelanqundao-FK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fukelanqundao-FK-Square-Chroma.png"
+    },
+    {
       "name": "fukelanqundao-FK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/fukelanqundao-FK-Color.png"
     },
@@ -1100,6 +1464,10 @@
     {
       "name": "mikeluonixiya-FM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mikeluonixiya-FM-Flag-Chroma.png"
+    },
+    {
+      "name": "mikeluonixiya-FM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mikeluonixiya-FM-Square-Chroma.png"
     },
     {
       "name": "mikeluonixiya-FM-Color.png",
@@ -1114,6 +1482,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/faluoqundao-FO-Flag-Chroma.png"
     },
     {
+      "name": "faluoqundao-FO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/faluoqundao-FO-Square-Chroma.png"
+    },
+    {
       "name": "faluoqundao-FO-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/faluoqundao-FO-Color.png"
     },
@@ -1124,6 +1496,10 @@
     {
       "name": "jiapeng-GA-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jiapeng-GA-Flag-Chroma.png"
+    },
+    {
+      "name": "jiapeng-GA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jiapeng-GA-Square-Chroma.png"
     },
     {
       "name": "jiapeng-GA-Color.png",
@@ -1138,6 +1514,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gelinnada-GD-Flag-Chroma.png"
     },
     {
+      "name": "gelinnada-GD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gelinnada-GD-Square-Chroma.png"
+    },
+    {
       "name": "gelinnada-GD-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/gelinnada-GD-Color.png"
     },
@@ -1148,6 +1528,10 @@
     {
       "name": "gelujiya-GE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gelujiya-GE-Flag-Chroma.png"
+    },
+    {
+      "name": "gelujiya-GE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gelujiya-GE-Square-Chroma.png"
     },
     {
       "name": "gelujiya-GE-Color.png",
@@ -1162,6 +1546,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fashuguiyana-GF-Flag-Chroma.png"
     },
     {
+      "name": "fashuguiyana-GF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fashuguiyana-GF-Square-Chroma.png"
+    },
+    {
       "name": "fashuguiyana-GF-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/fashuguiyana-GF-Color.png"
     },
@@ -1172,6 +1560,10 @@
     {
       "name": "genxidao-GG-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/genxidao-GG-Flag-Chroma.png"
+    },
+    {
+      "name": "genxidao-GG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/genxidao-GG-Square-Chroma.png"
     },
     {
       "name": "genxidao-GG-Color.png",
@@ -1186,6 +1578,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jiana-GH-Flag-Chroma.png"
     },
     {
+      "name": "jiana-GH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jiana-GH-Square-Chroma.png"
+    },
+    {
       "name": "jiana-GH-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/jiana-GH-Color.png"
     },
@@ -1196,6 +1592,10 @@
     {
       "name": "zhibuluotuo-GI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zhibuluotuo-GI-Flag-Chroma.png"
+    },
+    {
+      "name": "zhibuluotuo-GI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zhibuluotuo-GI-Square-Chroma.png"
     },
     {
       "name": "zhibuluotuo-GI-Color.png",
@@ -1210,6 +1610,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gelinglan-GL-Flag-Chroma.png"
     },
     {
+      "name": "gelinglan-GL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gelinglan-GL-Square-Chroma.png"
+    },
+    {
       "name": "gelinglan-GL-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/gelinglan-GL-Color.png"
     },
@@ -1220,6 +1624,10 @@
     {
       "name": "gangbiya-GM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/gangbiya-GM-Flag-Chroma.png"
+    },
+    {
+      "name": "gangbiya-GM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/gangbiya-GM-Square-Chroma.png"
     },
     {
       "name": "gangbiya-GM-Color.png",
@@ -1234,6 +1642,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jineiya-GN-Flag-Chroma.png"
     },
     {
+      "name": "jineiya-GN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jineiya-GN-Square-Chroma.png"
+    },
+    {
       "name": "jineiya-GN-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/jineiya-GN-Color.png"
     },
@@ -1244,6 +1656,10 @@
     {
       "name": "guadeluopu-GP-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/guadeluopu-GP-Flag-Chroma.png"
+    },
+    {
+      "name": "guadeluopu-GP-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/guadeluopu-GP-Square-Chroma.png"
     },
     {
       "name": "guadeluopu-GP-Color.png",
@@ -1258,6 +1674,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/chidaojineiya-GQ-Flag-Chroma.png"
     },
     {
+      "name": "chidaojineiya-GQ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/chidaojineiya-GQ-Square-Chroma.png"
+    },
+    {
       "name": "chidaojineiya-GQ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/chidaojineiya-GQ-Color.png"
     },
@@ -1268,6 +1688,10 @@
     {
       "name": "xila-GR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xila-GR-Flag-Chroma.png"
+    },
+    {
+      "name": "xila-GR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xila-GR-Square-Chroma.png"
     },
     {
       "name": "xila-GR-Color.png",
@@ -1282,6 +1706,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nanqiaozhiyahenansangweiqiqundao-GS-Flag-Chroma.png"
     },
     {
+      "name": "nanqiaozhiyahenansangweiqiqundao-GS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nanqiaozhiyahenansangweiqiqundao-GS-Square-Chroma.png"
+    },
+    {
       "name": "nanqiaozhiyahenansangweiqiqundao-GS-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/nanqiaozhiyahenansangweiqiqundao-GS-Color.png"
     },
@@ -1292,6 +1720,10 @@
     {
       "name": "weidimala-GT-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/weidimala-GT-Flag-Chroma.png"
+    },
+    {
+      "name": "weidimala-GT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/weidimala-GT-Square-Chroma.png"
     },
     {
       "name": "weidimala-GT-Color.png",
@@ -1306,6 +1738,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/guandao-GU-Flag-Chroma.png"
     },
     {
+      "name": "guandao-GU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/guandao-GU-Square-Chroma.png"
+    },
+    {
       "name": "guandao-GU-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/guandao-GU-Color.png"
     },
@@ -1316,6 +1752,10 @@
     {
       "name": "jineiyabishao-GW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jineiyabishao-GW-Flag-Chroma.png"
+    },
+    {
+      "name": "jineiyabishao-GW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jineiyabishao-GW-Square-Chroma.png"
     },
     {
       "name": "jineiyabishao-GW-Color.png",
@@ -1330,6 +1770,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/guiyana-GY-Flag-Chroma.png"
     },
     {
+      "name": "guiyana-GY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/guiyana-GY-Square-Chroma.png"
+    },
+    {
       "name": "guiyana-GY-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/guiyana-GY-Color.png"
     },
@@ -1340,6 +1784,10 @@
     {
       "name": "hededaohemaiketangnaqundao-HM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/hededaohemaiketangnaqundao-HM-Flag-Chroma.png"
+    },
+    {
+      "name": "hededaohemaiketangnaqundao-HM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/hededaohemaiketangnaqundao-HM-Square-Chroma.png"
     },
     {
       "name": "hededaohemaiketangnaqundao-HM-Color.png",
@@ -1354,6 +1802,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/hongdulasi-HN-Flag-Chroma.png"
     },
     {
+      "name": "hongdulasi-HN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/hongdulasi-HN-Square-Chroma.png"
+    },
+    {
       "name": "hongdulasi-HN-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/hongdulasi-HN-Color.png"
     },
@@ -1364,6 +1816,10 @@
     {
       "name": "keluodiya-HR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/keluodiya-HR-Flag-Chroma.png"
+    },
+    {
+      "name": "keluodiya-HR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/keluodiya-HR-Square-Chroma.png"
     },
     {
       "name": "keluodiya-HR-Color.png",
@@ -1378,6 +1834,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/haidi-HT-Flag-Chroma.png"
     },
     {
+      "name": "haidi-HT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/haidi-HT-Square-Chroma.png"
+    },
+    {
       "name": "haidi-HT-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/haidi-HT-Color.png"
     },
@@ -1388,6 +1848,10 @@
     {
       "name": "xiongyali-HU-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xiongyali-HU-Flag-Chroma.png"
+    },
+    {
+      "name": "xiongyali-HU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xiongyali-HU-Square-Chroma.png"
     },
     {
       "name": "xiongyali-HU-Color.png",
@@ -1402,6 +1866,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yindunixiya-yinni-ID-Flag-Chroma.png"
     },
     {
+      "name": "yindunixiya-yinni-ID-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yindunixiya-yinni-ID-Square-Chroma.png"
+    },
+    {
       "name": "yindunixiya-yinni-ID-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yindunixiya-yinni-ID-Color.png"
     },
@@ -1412,6 +1880,10 @@
     {
       "name": "aierlan-IE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aierlan-IE-Flag-Chroma.png"
+    },
+    {
+      "name": "aierlan-IE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aierlan-IE-Square-Chroma.png"
     },
     {
       "name": "aierlan-IE-Color.png",
@@ -1426,6 +1898,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yiselie-IL-Flag-Chroma.png"
     },
     {
+      "name": "yiselie-IL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yiselie-IL-Square-Chroma.png"
+    },
+    {
       "name": "yiselie-IL-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yiselie-IL-Color.png"
     },
@@ -1436,6 +1912,10 @@
     {
       "name": "maendao-IM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/maendao-IM-Flag-Chroma.png"
+    },
+    {
+      "name": "maendao-IM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/maendao-IM-Square-Chroma.png"
     },
     {
       "name": "maendao-IM-Color.png",
@@ -1450,6 +1930,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yingshuyinduyanglingdi-IO-Flag-Chroma.png"
     },
     {
+      "name": "yingshuyinduyanglingdi-IO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yingshuyinduyanglingdi-IO-Square-Chroma.png"
+    },
+    {
       "name": "yingshuyinduyanglingdi-IO-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yingshuyinduyanglingdi-IO-Color.png"
     },
@@ -1460,6 +1944,10 @@
     {
       "name": "yilake-IQ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yilake-IQ-Flag-Chroma.png"
+    },
+    {
+      "name": "yilake-IQ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yilake-IQ-Square-Chroma.png"
     },
     {
       "name": "yilake-IQ-Color.png",
@@ -1474,6 +1962,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yilang-IR-Flag-Chroma.png"
     },
     {
+      "name": "yilang-IR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yilang-IR-Square-Chroma.png"
+    },
+    {
       "name": "yilang-IR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yilang-IR-Color.png"
     },
@@ -1484,6 +1976,10 @@
     {
       "name": "bingdao-IS-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bingdao-IS-Flag-Chroma.png"
+    },
+    {
+      "name": "bingdao-IS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bingdao-IS-Square-Chroma.png"
     },
     {
       "name": "bingdao-IS-Color.png",
@@ -1498,6 +1994,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zexidao-JE-Flag-Chroma.png"
     },
     {
+      "name": "zexidao-JE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zexidao-JE-Square-Chroma.png"
+    },
+    {
       "name": "zexidao-JE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/zexidao-JE-Color.png"
     },
@@ -1508,6 +2008,10 @@
     {
       "name": "yamaijia-JM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yamaijia-JM-Flag-Chroma.png"
+    },
+    {
+      "name": "yamaijia-JM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yamaijia-JM-Square-Chroma.png"
     },
     {
       "name": "yamaijia-JM-Color.png",
@@ -1522,6 +2026,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yuedan-JO-Flag-Chroma.png"
     },
     {
+      "name": "yuedan-JO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yuedan-JO-Square-Chroma.png"
+    },
+    {
       "name": "yuedan-JO-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yuedan-JO-Color.png"
     },
@@ -1532,6 +2040,10 @@
     {
       "name": "kenniya-KE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kenniya-KE-Flag-Chroma.png"
+    },
+    {
+      "name": "kenniya-KE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kenniya-KE-Square-Chroma.png"
     },
     {
       "name": "kenniya-KE-Color.png",
@@ -1546,6 +2058,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jierjisisitan-KG-Flag-Chroma.png"
     },
     {
+      "name": "jierjisisitan-KG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jierjisisitan-KG-Square-Chroma.png"
+    },
+    {
       "name": "jierjisisitan-KG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/jierjisisitan-KG-Color.png"
     },
@@ -1556,6 +2072,10 @@
     {
       "name": "jilibasi-KI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jilibasi-KI-Flag-Chroma.png"
+    },
+    {
+      "name": "jilibasi-KI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jilibasi-KI-Square-Chroma.png"
     },
     {
       "name": "jilibasi-KI-Color.png",
@@ -1570,6 +2090,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kemoluo-KM-Flag-Chroma.png"
     },
     {
+      "name": "kemoluo-KM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kemoluo-KM-Square-Chroma.png"
+    },
+    {
       "name": "kemoluo-KM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/kemoluo-KM-Color.png"
     },
@@ -1580,6 +2104,10 @@
     {
       "name": "shengjiciheniweisi-KN-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengjiciheniweisi-KN-Flag-Chroma.png"
+    },
+    {
+      "name": "shengjiciheniweisi-KN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengjiciheniweisi-KN-Square-Chroma.png"
     },
     {
       "name": "shengjiciheniweisi-KN-Color.png",
@@ -1594,6 +2122,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/chaoxian-KP-Flag-Chroma.png"
     },
     {
+      "name": "chaoxian-KP-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/chaoxian-KP-Square-Chroma.png"
+    },
+    {
       "name": "chaoxian-KP-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/chaoxian-KP-Color.png"
     },
@@ -1604,6 +2136,10 @@
     {
       "name": "keweite-KW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/keweite-KW-Flag-Chroma.png"
+    },
+    {
+      "name": "keweite-KW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/keweite-KW-Square-Chroma.png"
     },
     {
       "name": "keweite-KW-Color.png",
@@ -1618,6 +2154,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kaimanqundao-KY-Flag-Chroma.png"
     },
     {
+      "name": "kaimanqundao-KY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kaimanqundao-KY-Square-Chroma.png"
+    },
+    {
       "name": "kaimanqundao-KY-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/kaimanqundao-KY-Color.png"
     },
@@ -1628,6 +2168,10 @@
     {
       "name": "hasakesitan-KZ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/hasakesitan-KZ-Flag-Chroma.png"
+    },
+    {
+      "name": "hasakesitan-KZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/hasakesitan-KZ-Square-Chroma.png"
     },
     {
       "name": "hasakesitan-KZ-Color.png",
@@ -1642,6 +2186,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/laowo-LA-Flag-Chroma.png"
     },
     {
+      "name": "laowo-LA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/laowo-LA-Square-Chroma.png"
+    },
+    {
       "name": "laowo-LA-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/laowo-LA-Color.png"
     },
@@ -1652,6 +2200,10 @@
     {
       "name": "libanen-LB-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/libanen-LB-Flag-Chroma.png"
+    },
+    {
+      "name": "libanen-LB-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/libanen-LB-Square-Chroma.png"
     },
     {
       "name": "libanen-LB-Color.png",
@@ -1666,6 +2218,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengluxiya-LC-Flag-Chroma.png"
     },
     {
+      "name": "shengluxiya-LC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengluxiya-LC-Square-Chroma.png"
+    },
+    {
       "name": "shengluxiya-LC-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shengluxiya-LC-Color.png"
     },
@@ -1676,6 +2232,10 @@
     {
       "name": "liezhidunshideng-LI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/liezhidunshideng-LI-Flag-Chroma.png"
+    },
+    {
+      "name": "liezhidunshideng-LI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/liezhidunshideng-LI-Square-Chroma.png"
     },
     {
       "name": "liezhidunshideng-LI-Color.png",
@@ -1690,6 +2250,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/sililanka-LK-Flag-Chroma.png"
     },
     {
+      "name": "sililanka-LK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/sililanka-LK-Square-Chroma.png"
+    },
+    {
       "name": "sililanka-LK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/sililanka-LK-Color.png"
     },
@@ -1700,6 +2264,10 @@
     {
       "name": "libiliya-LR-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/libiliya-LR-Flag-Chroma.png"
+    },
+    {
+      "name": "libiliya-LR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/libiliya-LR-Square-Chroma.png"
     },
     {
       "name": "libiliya-LR-Color.png",
@@ -1714,6 +2282,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/laisuotuo-LS-Flag-Chroma.png"
     },
     {
+      "name": "laisuotuo-LS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/laisuotuo-LS-Square-Chroma.png"
+    },
+    {
       "name": "laisuotuo-LS-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/laisuotuo-LS-Color.png"
     },
@@ -1724,6 +2296,10 @@
     {
       "name": "litaowan-LT-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/litaowan-LT-Flag-Chroma.png"
+    },
+    {
+      "name": "litaowan-LT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/litaowan-LT-Square-Chroma.png"
     },
     {
       "name": "litaowan-LT-Color.png",
@@ -1738,6 +2314,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/lusenbao-LU-Flag-Chroma.png"
     },
     {
+      "name": "lusenbao-LU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/lusenbao-LU-Square-Chroma.png"
+    },
+    {
       "name": "lusenbao-LU-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/lusenbao-LU-Color.png"
     },
@@ -1748,6 +2328,10 @@
     {
       "name": "latuoweiya-LV-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/latuoweiya-LV-Flag-Chroma.png"
+    },
+    {
+      "name": "latuoweiya-LV-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/latuoweiya-LV-Square-Chroma.png"
     },
     {
       "name": "latuoweiya-LV-Color.png",
@@ -1762,6 +2346,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/libiya-LY-Flag-Chroma.png"
     },
     {
+      "name": "libiya-LY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/libiya-LY-Square-Chroma.png"
+    },
+    {
       "name": "libiya-LY-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/libiya-LY-Color.png"
     },
@@ -1772,6 +2360,10 @@
     {
       "name": "moluoge-MA-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/moluoge-MA-Flag-Chroma.png"
+    },
+    {
+      "name": "moluoge-MA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/moluoge-MA-Square-Chroma.png"
     },
     {
       "name": "moluoge-MA-Color.png",
@@ -1786,6 +2378,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/monage-MC-Flag-Chroma.png"
     },
     {
+      "name": "monage-MC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/monage-MC-Square-Chroma.png"
+    },
+    {
       "name": "monage-MC-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/monage-MC-Color.png"
     },
@@ -1796,6 +2392,10 @@
     {
       "name": "moerduowa-MD-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/moerduowa-MD-Flag-Chroma.png"
+    },
+    {
+      "name": "moerduowa-MD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/moerduowa-MD-Square-Chroma.png"
     },
     {
       "name": "moerduowa-MD-Color.png",
@@ -1810,6 +2410,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/heishan-ME-Flag-Chroma.png"
     },
     {
+      "name": "heishan-ME-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/heishan-ME-Square-Chroma.png"
+    },
+    {
       "name": "heishan-ME-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/heishan-ME-Color.png"
     },
@@ -1820,6 +2424,10 @@
     {
       "name": "fashushengmading-MF-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fashushengmading-MF-Flag-Chroma.png"
+    },
+    {
+      "name": "fashushengmading-MF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fashushengmading-MF-Square-Chroma.png"
     },
     {
       "name": "fashushengmading-MF-Color.png",
@@ -1834,6 +2442,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/madajiasijia-MG-Flag-Chroma.png"
     },
     {
+      "name": "madajiasijia-MG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/madajiasijia-MG-Square-Chroma.png"
+    },
+    {
       "name": "madajiasijia-MG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/madajiasijia-MG-Color.png"
     },
@@ -1844,6 +2456,10 @@
     {
       "name": "mashaoerqundao-MH-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mashaoerqundao-MH-Flag-Chroma.png"
+    },
+    {
+      "name": "mashaoerqundao-MH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mashaoerqundao-MH-Square-Chroma.png"
     },
     {
       "name": "mashaoerqundao-MH-Color.png",
@@ -1858,6 +2474,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/beimaqidun-MK-Flag-Chroma.png"
     },
     {
+      "name": "beimaqidun-MK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/beimaqidun-MK-Square-Chroma.png"
+    },
+    {
       "name": "beimaqidun-MK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/beimaqidun-MK-Color.png"
     },
@@ -1868,6 +2488,10 @@
     {
       "name": "mali-ML-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mali-ML-Flag-Chroma.png"
+    },
+    {
+      "name": "mali-ML-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mali-ML-Square-Chroma.png"
     },
     {
       "name": "mali-ML-Color.png",
@@ -1882,6 +2506,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/miandian-MM-Flag-Chroma.png"
     },
     {
+      "name": "miandian-MM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/miandian-MM-Square-Chroma.png"
+    },
+    {
       "name": "miandian-MM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/miandian-MM-Color.png"
     },
@@ -1892,6 +2520,10 @@
     {
       "name": "menggu-MN-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/menggu-MN-Flag-Chroma.png"
+    },
+    {
+      "name": "menggu-MN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/menggu-MN-Square-Chroma.png"
     },
     {
       "name": "menggu-MN-Color.png",
@@ -1906,6 +2538,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/beimaliyanaqundao-MP-Flag-Chroma.png"
     },
     {
+      "name": "beimaliyanaqundao-MP-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/beimaliyanaqundao-MP-Square-Chroma.png"
+    },
+    {
       "name": "beimaliyanaqundao-MP-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/beimaliyanaqundao-MP-Color.png"
     },
@@ -1916,6 +2552,10 @@
     {
       "name": "matinike-MQ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/matinike-MQ-Flag-Chroma.png"
+    },
+    {
+      "name": "matinike-MQ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/matinike-MQ-Square-Chroma.png"
     },
     {
       "name": "matinike-MQ-Color.png",
@@ -1930,6 +2570,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/maolitaniya-MR-Flag-Chroma.png"
     },
     {
+      "name": "maolitaniya-MR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/maolitaniya-MR-Square-Chroma.png"
+    },
+    {
       "name": "maolitaniya-MR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/maolitaniya-MR-Color.png"
     },
@@ -1940,6 +2584,10 @@
     {
       "name": "mengtesailate-MS-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mengtesailate-MS-Flag-Chroma.png"
+    },
+    {
+      "name": "mengtesailate-MS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mengtesailate-MS-Square-Chroma.png"
     },
     {
       "name": "mengtesailate-MS-Color.png",
@@ -1954,6 +2602,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/maerta-MT-Flag-Chroma.png"
     },
     {
+      "name": "maerta-MT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/maerta-MT-Square-Chroma.png"
+    },
+    {
       "name": "maerta-MT-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/maerta-MT-Color.png"
     },
@@ -1964,6 +2616,10 @@
     {
       "name": "maoliqiusi-MU-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/maoliqiusi-MU-Flag-Chroma.png"
+    },
+    {
+      "name": "maoliqiusi-MU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/maoliqiusi-MU-Square-Chroma.png"
     },
     {
       "name": "maoliqiusi-MU-Color.png",
@@ -1978,6 +2634,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/maerdaifu-MV-Flag-Chroma.png"
     },
     {
+      "name": "maerdaifu-MV-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/maerdaifu-MV-Square-Chroma.png"
+    },
+    {
       "name": "maerdaifu-MV-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/maerdaifu-MV-Color.png"
     },
@@ -1988,6 +2648,10 @@
     {
       "name": "malawei-MW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/malawei-MW-Flag-Chroma.png"
+    },
+    {
+      "name": "malawei-MW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/malawei-MW-Square-Chroma.png"
     },
     {
       "name": "malawei-MW-Color.png",
@@ -2002,6 +2666,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/moxige-MX-Flag-Chroma.png"
     },
     {
+      "name": "moxige-MX-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/moxige-MX-Square-Chroma.png"
+    },
+    {
       "name": "moxige-MX-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/moxige-MX-Color.png"
     },
@@ -2012,6 +2680,10 @@
     {
       "name": "mosangbike-MZ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mosangbike-MZ-Flag-Chroma.png"
+    },
+    {
+      "name": "mosangbike-MZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mosangbike-MZ-Square-Chroma.png"
     },
     {
       "name": "mosangbike-MZ-Color.png",
@@ -2026,6 +2698,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/namibiya-NA-Flag-Chroma.png"
     },
     {
+      "name": "namibiya-NA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/namibiya-NA-Square-Chroma.png"
+    },
+    {
       "name": "namibiya-NA-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/namibiya-NA-Color.png"
     },
@@ -2036,6 +2712,10 @@
     {
       "name": "xinkaliduoniya-NC-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xinkaliduoniya-NC-Flag-Chroma.png"
+    },
+    {
+      "name": "xinkaliduoniya-NC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xinkaliduoniya-NC-Square-Chroma.png"
     },
     {
       "name": "xinkaliduoniya-NC-Color.png",
@@ -2050,6 +2730,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nirier-NE-Flag-Chroma.png"
     },
     {
+      "name": "nirier-NE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nirier-NE-Square-Chroma.png"
+    },
+    {
       "name": "nirier-NE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/nirier-NE-Color.png"
     },
@@ -2060,6 +2744,10 @@
     {
       "name": "nuofukedao-NF-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nuofukedao-NF-Flag-Chroma.png"
+    },
+    {
+      "name": "nuofukedao-NF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nuofukedao-NF-Square-Chroma.png"
     },
     {
       "name": "nuofukedao-NF-Color.png",
@@ -2074,6 +2762,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/niriliya-NG-Flag-Chroma.png"
     },
     {
+      "name": "niriliya-NG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/niriliya-NG-Square-Chroma.png"
+    },
+    {
       "name": "niriliya-NG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/niriliya-NG-Color.png"
     },
@@ -2084,6 +2776,10 @@
     {
       "name": "nijialagua-NI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nijialagua-NI-Flag-Chroma.png"
+    },
+    {
+      "name": "nijialagua-NI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nijialagua-NI-Square-Chroma.png"
     },
     {
       "name": "nijialagua-NI-Color.png",
@@ -2098,6 +2794,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nuowei-NO-Flag-Chroma.png"
     },
     {
+      "name": "nuowei-NO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nuowei-NO-Square-Chroma.png"
+    },
+    {
       "name": "nuowei-NO-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/nuowei-NO-Color.png"
     },
@@ -2108,6 +2808,10 @@
     {
       "name": "nipoer-NP-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nipoer-NP-Flag-Chroma.png"
+    },
+    {
+      "name": "nipoer-NP-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nipoer-NP-Square-Chroma.png"
     },
     {
       "name": "nipoer-NP-Color.png",
@@ -2122,6 +2826,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/naolu-NR-Flag-Chroma.png"
     },
     {
+      "name": "naolu-NR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/naolu-NR-Square-Chroma.png"
+    },
+    {
       "name": "naolu-NR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/naolu-NR-Color.png"
     },
@@ -2132,6 +2840,10 @@
     {
       "name": "niuai-NU-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/niuai-NU-Flag-Chroma.png"
+    },
+    {
+      "name": "niuai-NU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/niuai-NU-Square-Chroma.png"
     },
     {
       "name": "niuai-NU-Color.png",
@@ -2146,6 +2858,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xinxilan-niuxilan-NZ-Flag-Chroma.png"
     },
     {
+      "name": "xinxilan-niuxilan-NZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xinxilan-niuxilan-NZ-Square-Chroma.png"
+    },
+    {
       "name": "xinxilan-niuxilan-NZ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/xinxilan-niuxilan-NZ-Color.png"
     },
@@ -2156,6 +2872,10 @@
     {
       "name": "aman-OM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/aman-OM-Flag-Chroma.png"
+    },
+    {
+      "name": "aman-OM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/aman-OM-Square-Chroma.png"
     },
     {
       "name": "aman-OM-Color.png",
@@ -2170,6 +2890,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/banama-PA-Flag-Chroma.png"
     },
     {
+      "name": "banama-PA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/banama-PA-Square-Chroma.png"
+    },
+    {
       "name": "banama-PA-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/banama-PA-Color.png"
     },
@@ -2180,6 +2904,10 @@
     {
       "name": "bilu-milu-PE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bilu-milu-PE-Flag-Chroma.png"
+    },
+    {
+      "name": "bilu-milu-PE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bilu-milu-PE-Square-Chroma.png"
     },
     {
       "name": "bilu-milu-PE-Color.png",
@@ -2194,6 +2922,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fashubolinixiya-PF-Flag-Chroma.png"
     },
     {
+      "name": "fashubolinixiya-PF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fashubolinixiya-PF-Square-Chroma.png"
+    },
+    {
       "name": "fashubolinixiya-PF-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/fashubolinixiya-PF-Color.png"
     },
@@ -2204,6 +2936,10 @@
     {
       "name": "babuyaxinjineiya-PG-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/babuyaxinjineiya-PG-Flag-Chroma.png"
+    },
+    {
+      "name": "babuyaxinjineiya-PG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/babuyaxinjineiya-PG-Square-Chroma.png"
     },
     {
       "name": "babuyaxinjineiya-PG-Color.png",
@@ -2218,6 +2954,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bajisitan-PK-Flag-Chroma.png"
     },
     {
+      "name": "bajisitan-PK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bajisitan-PK-Square-Chroma.png"
+    },
+    {
       "name": "bajisitan-PK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/bajisitan-PK-Color.png"
     },
@@ -2228,6 +2968,10 @@
     {
       "name": "bolan-PL-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/bolan-PL-Flag-Chroma.png"
+    },
+    {
+      "name": "bolan-PL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/bolan-PL-Square-Chroma.png"
     },
     {
       "name": "bolan-PL-Color.png",
@@ -2242,6 +2986,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengpiaierhemikelongqundao-PM-Flag-Chroma.png"
     },
     {
+      "name": "shengpiaierhemikelongqundao-PM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengpiaierhemikelongqundao-PM-Square-Chroma.png"
+    },
+    {
       "name": "shengpiaierhemikelongqundao-PM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shengpiaierhemikelongqundao-PM-Color.png"
     },
@@ -2252,6 +3000,10 @@
     {
       "name": "pitekaienqundao-PN-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/pitekaienqundao-PN-Flag-Chroma.png"
+    },
+    {
+      "name": "pitekaienqundao-PN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/pitekaienqundao-PN-Square-Chroma.png"
     },
     {
       "name": "pitekaienqundao-PN-Color.png",
@@ -2266,6 +3018,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/boduolige-PR-Flag-Chroma.png"
     },
     {
+      "name": "boduolige-PR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/boduolige-PR-Square-Chroma.png"
+    },
+    {
       "name": "boduolige-PR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/boduolige-PR-Color.png"
     },
@@ -2276,6 +3032,10 @@
     {
       "name": "baleisitanlingtu-baleisitan-PS-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/baleisitanlingtu-baleisitan-PS-Flag-Chroma.png"
+    },
+    {
+      "name": "baleisitanlingtu-baleisitan-PS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/baleisitanlingtu-baleisitan-PS-Square-Chroma.png"
     },
     {
       "name": "baleisitanlingtu-baleisitan-PS-Color.png",
@@ -2290,6 +3050,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/putaoya-PT-Flag-Chroma.png"
     },
     {
+      "name": "putaoya-PT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/putaoya-PT-Square-Chroma.png"
+    },
+    {
       "name": "putaoya-PT-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/putaoya-PT-Color.png"
     },
@@ -2300,6 +3064,10 @@
     {
       "name": "palao-PW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/palao-PW-Flag-Chroma.png"
+    },
+    {
+      "name": "palao-PW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/palao-PW-Square-Chroma.png"
     },
     {
       "name": "palao-PW-Color.png",
@@ -2314,6 +3082,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/balagui-PY-Flag-Chroma.png"
     },
     {
+      "name": "balagui-PY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/balagui-PY-Square-Chroma.png"
+    },
+    {
       "name": "balagui-PY-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/balagui-PY-Color.png"
     },
@@ -2324,6 +3096,10 @@
     {
       "name": "kataer-QA-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kataer-QA-Flag-Chroma.png"
+    },
+    {
+      "name": "kataer-QA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kataer-QA-Square-Chroma.png"
     },
     {
       "name": "kataer-QA-Color.png",
@@ -2338,6 +3114,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/liuniwang-RE-Flag-Chroma.png"
     },
     {
+      "name": "liuniwang-RE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/liuniwang-RE-Square-Chroma.png"
+    },
+    {
       "name": "liuniwang-RE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/liuniwang-RE-Color.png"
     },
@@ -2348,6 +3128,10 @@
     {
       "name": "luomaniya-RO-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/luomaniya-RO-Flag-Chroma.png"
+    },
+    {
+      "name": "luomaniya-RO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/luomaniya-RO-Square-Chroma.png"
     },
     {
       "name": "luomaniya-RO-Color.png",
@@ -2362,6 +3146,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/saierweiya-RS-Flag-Chroma.png"
     },
     {
+      "name": "saierweiya-RS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/saierweiya-RS-Square-Chroma.png"
+    },
+    {
       "name": "saierweiya-RS-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/saierweiya-RS-Color.png"
     },
@@ -2372,6 +3160,10 @@
     {
       "name": "luwangda-RW-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/luwangda-RW-Flag-Chroma.png"
+    },
+    {
+      "name": "luwangda-RW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/luwangda-RW-Square-Chroma.png"
     },
     {
       "name": "luwangda-RW-Color.png",
@@ -2386,6 +3178,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shatealabo-shate-SA-Flag-Chroma.png"
     },
     {
+      "name": "shatealabo-shate-SA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shatealabo-shate-SA-Square-Chroma.png"
+    },
+    {
       "name": "shatealabo-shate-SA-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shatealabo-shate-SA-Color.png"
     },
@@ -2396,6 +3192,10 @@
     {
       "name": "suoluomenqundao-SB-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/suoluomenqundao-SB-Flag-Chroma.png"
+    },
+    {
+      "name": "suoluomenqundao-SB-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/suoluomenqundao-SB-Square-Chroma.png"
     },
     {
       "name": "suoluomenqundao-SB-Color.png",
@@ -2410,6 +3210,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/saisheer-SC-Flag-Chroma.png"
     },
     {
+      "name": "saisheer-SC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/saisheer-SC-Square-Chroma.png"
+    },
+    {
       "name": "saisheer-SC-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/saisheer-SC-Color.png"
     },
@@ -2420,6 +3224,10 @@
     {
       "name": "sudan-SD-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/sudan-SD-Flag-Chroma.png"
+    },
+    {
+      "name": "sudan-SD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/sudan-SD-Square-Chroma.png"
     },
     {
       "name": "sudan-SD-Color.png",
@@ -2434,6 +3242,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/ruidian-SE-Flag-Chroma.png"
     },
     {
+      "name": "ruidian-SE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/ruidian-SE-Square-Chroma.png"
+    },
+    {
       "name": "ruidian-SE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/ruidian-SE-Color.png"
     },
@@ -2444,6 +3256,10 @@
     {
       "name": "shengheleina-SH-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengheleina-SH-Flag-Chroma.png"
+    },
+    {
+      "name": "shengheleina-SH-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengheleina-SH-Square-Chroma.png"
     },
     {
       "name": "shengheleina-SH-Color.png",
@@ -2458,6 +3274,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/siluowenniya-SI-Flag-Chroma.png"
     },
     {
+      "name": "siluowenniya-SI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/siluowenniya-SI-Square-Chroma.png"
+    },
+    {
       "name": "siluowenniya-SI-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/siluowenniya-SI-Color.png"
     },
@@ -2468,6 +3288,10 @@
     {
       "name": "siwaerbaheyangmayan-SJ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/siwaerbaheyangmayan-SJ-Flag-Chroma.png"
+    },
+    {
+      "name": "siwaerbaheyangmayan-SJ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/siwaerbaheyangmayan-SJ-Square-Chroma.png"
     },
     {
       "name": "siwaerbaheyangmayan-SJ-Color.png",
@@ -2482,6 +3306,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/sailaliang-SL-Flag-Chroma.png"
     },
     {
+      "name": "sailaliang-SL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/sailaliang-SL-Square-Chroma.png"
+    },
+    {
       "name": "sailaliang-SL-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/sailaliang-SL-Color.png"
     },
@@ -2492,6 +3320,10 @@
     {
       "name": "shengmalinuo-SM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengmalinuo-SM-Flag-Chroma.png"
+    },
+    {
+      "name": "shengmalinuo-SM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengmalinuo-SM-Square-Chroma.png"
     },
     {
       "name": "shengmalinuo-SM-Color.png",
@@ -2506,6 +3338,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/saineijiaer-SN-Flag-Chroma.png"
     },
     {
+      "name": "saineijiaer-SN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/saineijiaer-SN-Square-Chroma.png"
+    },
+    {
       "name": "saineijiaer-SN-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/saineijiaer-SN-Color.png"
     },
@@ -2516,6 +3352,10 @@
     {
       "name": "suomali-SO-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/suomali-SO-Flag-Chroma.png"
+    },
+    {
+      "name": "suomali-SO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/suomali-SO-Square-Chroma.png"
     },
     {
       "name": "suomali-SO-Color.png",
@@ -2530,6 +3370,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/sulinan-SR-Flag-Chroma.png"
     },
     {
+      "name": "sulinan-SR-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/sulinan-SR-Square-Chroma.png"
+    },
+    {
       "name": "sulinan-SR-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/sulinan-SR-Color.png"
     },
@@ -2540,6 +3384,10 @@
     {
       "name": "nansudan-SS-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nansudan-SS-Flag-Chroma.png"
+    },
+    {
+      "name": "nansudan-SS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nansudan-SS-Square-Chroma.png"
     },
     {
       "name": "nansudan-SS-Color.png",
@@ -2554,6 +3402,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengduomeihepulinxibi-ST-Flag-Chroma.png"
     },
     {
+      "name": "shengduomeihepulinxibi-ST-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengduomeihepulinxibi-ST-Square-Chroma.png"
+    },
+    {
       "name": "shengduomeihepulinxibi-ST-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shengduomeihepulinxibi-ST-Color.png"
     },
@@ -2564,6 +3416,10 @@
     {
       "name": "saerwaduo-SV-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/saerwaduo-SV-Flag-Chroma.png"
+    },
+    {
+      "name": "saerwaduo-SV-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/saerwaduo-SV-Square-Chroma.png"
     },
     {
       "name": "saerwaduo-SV-Color.png",
@@ -2578,6 +3434,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/heshushengmading-SX-Flag-Chroma.png"
     },
     {
+      "name": "heshushengmading-SX-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/heshushengmading-SX-Square-Chroma.png"
+    },
+    {
       "name": "heshushengmading-SX-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/heshushengmading-SX-Color.png"
     },
@@ -2588,6 +3448,10 @@
     {
       "name": "xuliya-SY-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/xuliya-SY-Flag-Chroma.png"
+    },
+    {
+      "name": "xuliya-SY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/xuliya-SY-Square-Chroma.png"
     },
     {
       "name": "xuliya-SY-Color.png",
@@ -2602,6 +3466,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/siweishilan-SZ-Flag-Chroma.png"
     },
     {
+      "name": "siweishilan-SZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/siweishilan-SZ-Square-Chroma.png"
+    },
+    {
       "name": "siweishilan-SZ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/siweishilan-SZ-Color.png"
     },
@@ -2612,6 +3480,10 @@
     {
       "name": "tekesihekaikesiqundao-TC-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tekesihekaikesiqundao-TC-Flag-Chroma.png"
+    },
+    {
+      "name": "tekesihekaikesiqundao-TC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tekesihekaikesiqundao-TC-Square-Chroma.png"
     },
     {
       "name": "tekesihekaikesiqundao-TC-Color.png",
@@ -2626,6 +3498,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zhade-TD-Flag-Chroma.png"
     },
     {
+      "name": "zhade-TD-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zhade-TD-Square-Chroma.png"
+    },
+    {
       "name": "zhade-TD-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/zhade-TD-Color.png"
     },
@@ -2636,6 +3512,10 @@
     {
       "name": "fashunanbulingdi-TF-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fashunanbulingdi-TF-Flag-Chroma.png"
+    },
+    {
+      "name": "fashunanbulingdi-TF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fashunanbulingdi-TF-Square-Chroma.png"
     },
     {
       "name": "fashunanbulingdi-TF-Color.png",
@@ -2650,6 +3530,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/duoge-TG-Flag-Chroma.png"
     },
     {
+      "name": "duoge-TG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/duoge-TG-Square-Chroma.png"
+    },
+    {
       "name": "duoge-TG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/duoge-TG-Color.png"
     },
@@ -2660,6 +3544,10 @@
     {
       "name": "tajikesitan-TJ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tajikesitan-TJ-Flag-Chroma.png"
+    },
+    {
+      "name": "tajikesitan-TJ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tajikesitan-TJ-Square-Chroma.png"
     },
     {
       "name": "tajikesitan-TJ-Color.png",
@@ -2674,6 +3562,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tuokelao-TK-Flag-Chroma.png"
     },
     {
+      "name": "tuokelao-TK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tuokelao-TK-Square-Chroma.png"
+    },
+    {
       "name": "tuokelao-TK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/tuokelao-TK-Color.png"
     },
@@ -2684,6 +3576,10 @@
     {
       "name": "dongdiwen-TL-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/dongdiwen-TL-Flag-Chroma.png"
+    },
+    {
+      "name": "dongdiwen-TL-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/dongdiwen-TL-Square-Chroma.png"
     },
     {
       "name": "dongdiwen-TL-Color.png",
@@ -2698,6 +3594,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tukumansitan-TM-Flag-Chroma.png"
     },
     {
+      "name": "tukumansitan-TM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tukumansitan-TM-Square-Chroma.png"
+    },
+    {
       "name": "tukumansitan-TM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/tukumansitan-TM-Color.png"
     },
@@ -2708,6 +3608,10 @@
     {
       "name": "tunisi-TN-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tunisi-TN-Flag-Chroma.png"
+    },
+    {
+      "name": "tunisi-TN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tunisi-TN-Square-Chroma.png"
     },
     {
       "name": "tunisi-TN-Color.png",
@@ -2722,6 +3626,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tangjia-TO-Flag-Chroma.png"
     },
     {
+      "name": "tangjia-TO-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tangjia-TO-Square-Chroma.png"
+    },
+    {
       "name": "tangjia-TO-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/tangjia-TO-Color.png"
     },
@@ -2732,6 +3640,10 @@
     {
       "name": "telinidaheduobage-TT-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/telinidaheduobage-TT-Flag-Chroma.png"
+    },
+    {
+      "name": "telinidaheduobage-TT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/telinidaheduobage-TT-Square-Chroma.png"
     },
     {
       "name": "telinidaheduobage-TT-Color.png",
@@ -2746,6 +3658,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tuwalu-TV-Flag-Chroma.png"
     },
     {
+      "name": "tuwalu-TV-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tuwalu-TV-Square-Chroma.png"
+    },
+    {
       "name": "tuwalu-TV-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/tuwalu-TV-Color.png"
     },
@@ -2756,6 +3672,10 @@
     {
       "name": "tansangniya-TZ-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/tansangniya-TZ-Flag-Chroma.png"
+    },
+    {
+      "name": "tansangniya-TZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/tansangniya-TZ-Square-Chroma.png"
     },
     {
       "name": "tansangniya-TZ-Color.png",
@@ -2770,6 +3690,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/wukelan-UA-Flag-Chroma.png"
     },
     {
+      "name": "wukelan-UA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/wukelan-UA-Square-Chroma.png"
+    },
+    {
       "name": "wukelan-UA-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/wukelan-UA-Color.png"
     },
@@ -2780,6 +3704,10 @@
     {
       "name": "wuganda-UG-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/wuganda-UG-Flag-Chroma.png"
+    },
+    {
+      "name": "wuganda-UG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/wuganda-UG-Square-Chroma.png"
     },
     {
       "name": "wuganda-UG-Color.png",
@@ -2794,6 +3722,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/meiguobentuwaixiaodaoyu-UM-Flag-Chroma.png"
     },
     {
+      "name": "meiguobentuwaixiaodaoyu-UM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/meiguobentuwaixiaodaoyu-UM-Square-Chroma.png"
+    },
+    {
       "name": "meiguobentuwaixiaodaoyu-UM-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Color/meiguobentuwaixiaodaoyu-UM-Color.png"
     },
@@ -2804,6 +3736,10 @@
     {
       "name": "wulagui-UY-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/wulagui-UY-Flag-Chroma.png"
+    },
+    {
+      "name": "wulagui-UY-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/wulagui-UY-Square-Chroma.png"
     },
     {
       "name": "wulagui-UY-Color.png",
@@ -2818,6 +3754,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/wuzibiekesitan-UZ-Flag-Chroma.png"
     },
     {
+      "name": "wuzibiekesitan-UZ-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/wuzibiekesitan-UZ-Square-Chroma.png"
+    },
+    {
       "name": "wuzibiekesitan-UZ-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/wuzibiekesitan-UZ-Color.png"
     },
@@ -2828,6 +3768,10 @@
     {
       "name": "fandigang-VA-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/fandigang-VA-Flag-Chroma.png"
+    },
+    {
+      "name": "fandigang-VA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/fandigang-VA-Square-Chroma.png"
     },
     {
       "name": "fandigang-VA-Color.png",
@@ -2842,6 +3786,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/shengwensentehegelinnadingsi-VC-Flag-Chroma.png"
     },
     {
+      "name": "shengwensentehegelinnadingsi-VC-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/shengwensentehegelinnadingsi-VC-Square-Chroma.png"
+    },
+    {
       "name": "shengwensentehegelinnadingsi-VC-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/shengwensentehegelinnadingsi-VC-Color.png"
     },
@@ -2852,6 +3800,10 @@
     {
       "name": "weineiruila-VE-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/weineiruila-VE-Flag-Chroma.png"
+    },
+    {
+      "name": "weineiruila-VE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/weineiruila-VE-Square-Chroma.png"
     },
     {
       "name": "weineiruila-VE-Color.png",
@@ -2866,6 +3818,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yingshuweierjingqundao-VG-Flag-Chroma.png"
     },
     {
+      "name": "yingshuweierjingqundao-VG-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yingshuweierjingqundao-VG-Square-Chroma.png"
+    },
+    {
       "name": "yingshuweierjingqundao-VG-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yingshuweierjingqundao-VG-Color.png"
     },
@@ -2876,6 +3832,10 @@
     {
       "name": "meishuweierjingqundao-VI-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/meishuweierjingqundao-VI-Flag-Chroma.png"
+    },
+    {
+      "name": "meishuweierjingqundao-VI-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/meishuweierjingqundao-VI-Square-Chroma.png"
     },
     {
       "name": "meishuweierjingqundao-VI-Color.png",
@@ -2890,6 +3850,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yuenan-VN-Flag-Chroma.png"
     },
     {
+      "name": "yuenan-VN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yuenan-VN-Square-Chroma.png"
+    },
+    {
       "name": "yuenan-VN-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yuenan-VN-Color.png"
     },
@@ -2900,6 +3864,10 @@
     {
       "name": "wanuatu-VU-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/wanuatu-VU-Flag-Chroma.png"
+    },
+    {
+      "name": "wanuatu-VU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/wanuatu-VU-Square-Chroma.png"
     },
     {
       "name": "wanuatu-VU-Color.png",
@@ -2914,6 +3882,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/walisihefutuna-WF-Flag-Chroma.png"
     },
     {
+      "name": "walisihefutuna-WF-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/walisihefutuna-WF-Square-Chroma.png"
+    },
+    {
       "name": "walisihefutuna-WF-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/walisihefutuna-WF-Color.png"
     },
@@ -2924,6 +3896,10 @@
     {
       "name": "samoya-WS-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/samoya-WS-Flag-Chroma.png"
+    },
+    {
+      "name": "samoya-WS-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/samoya-WS-Square-Chroma.png"
     },
     {
       "name": "samoya-WS-Color.png",
@@ -2938,6 +3914,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yemen-YE-Flag-Chroma.png"
     },
     {
+      "name": "yemen-YE-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yemen-YE-Square-Chroma.png"
+    },
+    {
       "name": "yemen-YE-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/yemen-YE-Color.png"
     },
@@ -2948,6 +3928,10 @@
     {
       "name": "mayuete-YT-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/mayuete-YT-Flag-Chroma.png"
+    },
+    {
+      "name": "mayuete-YT-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/mayuete-YT-Square-Chroma.png"
     },
     {
       "name": "mayuete-YT-Color.png",
@@ -2962,6 +3946,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/nanfei-ZA-Flag-Chroma.png"
     },
     {
+      "name": "nanfei-ZA-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/nanfei-ZA-Square-Chroma.png"
+    },
+    {
       "name": "nanfei-ZA-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/nanfei-ZA-Color.png"
     },
@@ -2972,6 +3960,10 @@
     {
       "name": "zanbiya-ZM-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/zanbiya-ZM-Flag-Chroma.png"
+    },
+    {
+      "name": "zanbiya-ZM-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/zanbiya-ZM-Square-Chroma.png"
     },
     {
       "name": "zanbiya-ZM-Color.png",
@@ -2986,6 +3978,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/jinbabuwei-ZW-Flag-Chroma.png"
     },
     {
+      "name": "jinbabuwei-ZW-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/jinbabuwei-ZW-Square-Chroma.png"
+    },
+    {
       "name": "jinbabuwei-ZW-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/jinbabuwei-ZW-Color.png"
     },
@@ -2996,6 +3992,10 @@
     {
       "name": "yingguo-UK-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/yingguo-UK-Flag-Chroma.png"
+    },
+    {
+      "name": "yingguo-UK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/yingguo-UK-Square-Chroma.png"
     },
     {
       "name": "yingguo-UK-Color.png",
@@ -3010,6 +4010,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/kesuowo-XK-Flag-Chroma.png"
     },
     {
+      "name": "kesuowo-XK-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/kesuowo-XK-Square-Chroma.png"
+    },
+    {
       "name": "kesuowo-XK-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/kesuowo-XK-Color.png"
     },
@@ -3022,6 +4026,10 @@
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/oumeng-EU-Flag-Chroma.png"
     },
     {
+      "name": "oumeng-EU-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/oumeng-EU-Square-Chroma.png"
+    },
+    {
       "name": "oumeng-EU-Color.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Color/oumeng-EU-Color.png"
     },
@@ -3032,6 +4040,10 @@
     {
       "name": "lianheguo-UN-Flag-Chroma.png",
       "url": "https://raw.githubusercontent.com/lanbejick/Surge/375e620bdec9e5f908844b6873ea1b38315e269e/icon/Chroma/Flags/lianheguo-UN-Flag-Chroma.png"
+    },
+    {
+      "name": "lianheguo-UN-Square-Chroma.png",
+      "url": "https://raw.githubusercontent.com/lanbejick/Surge/85b2a26b98d4ebdfef9099300cd06e4fc2c6e1b5/icon/Chroma/Squares/lianheguo-UN-Square-Chroma.png"
     },
     {
       "name": "lianheguo-UN-Color.png",

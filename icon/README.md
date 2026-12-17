@@ -1,17 +1,17 @@
 # Qure 全拼图标库
 
-选择喜欢的样式，将对应的链接复制到 Surge 图标库订阅入口。每套完整版都包含 1,043 个图标。
+选择喜欢的样式，将对应的链接复制到 Surge 图标库订阅入口。白色和阴影版各有 1,043 个图标，彩色版有 1,296 个。
 
 1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　白色图标，适合深色背景
 2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　白色图标配浅阴影，地区简称用中灰字
-3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　品牌配色、渐变简称和旗帜
+3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　品牌配色、渐变简称、矩形旗和圆角方旗
 
 <details>
-<summary>仅订阅国家和地区（每套 759 个图标）</summary>
+<summary>仅订阅国家和地区（白色和阴影版各 759 个，彩色版 1,012 个）</summary>
 
 [白色](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-Countries.json) · [阴影](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-Countries.json) · [彩色](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json)
 
-完整版已包含对应的国家和地区图标，无需重复订阅。
+也可以[仅订阅 253 枚彩色方旗](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Squares.json)。完整版已包含对应的国家和地区图标，无需重复订阅。
 
 </details>
 
