@@ -1,6 +1,51 @@
-# ==========================================================
-# 1. [Gemini 核心通讯网关与高级模型]
-# ==========================================================
+# Surge RULE-SET，策略由引用本清单的配置指定。
+# 优先匹配产品域名。共享服务只列必要主机，不按关键词、云服务商 ASN 或旧 IP 兜底。
+
+# Claude / Claude Code
+# claude.com 覆盖 platform 登录与令牌刷新、SSO 和文档，claude.ai 覆盖网页及下载。
+# anthropic.com 覆盖 API、Console 和 MCP，用户内容域覆盖浏览器桥接及 Artifacts。
+# https://code.claude.com/docs/en/network-config
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,anthropic.com
+
+# ChatGPT / OpenAI API / Codex
+# chatgpt.com 同时覆盖 Codex 流式请求与网页 WebSocket，文件与静态资源单独匹配。
+# https://help.openai.com/en/articles/9247338
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,chat.openai.com.cdn.cloudflare.net
+DOMAIN,openai-api.arkoselabs.com
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+DOMAIN,openaicomproductionae4b.blob.core.windows.net
+DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,openaiapi-site.azureedge.net
+DOMAIN,openaicom.imgix.net
+
+# 语音与实时通信。保留 LiveKit 的指定子域，避免代理整个托管网络。
+DOMAIN-SUFFIX,chatgpt.livekit.cloud
+DOMAIN-SUFFIX,host.livekit.cloud
+DOMAIN-SUFFIX,turn.livekit.cloud
+
+# 仅保留原有共享服务中明确使用的主机。上层的广告和隐私拦截规则仍然优先。
+DOMAIN,js.stripe.com
+DOMAIN,js.intercomcdn.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,rum.browser-intake-datadoghq.com
+
+# Gemini 网页、移动端与内容预览
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,gemini.usercontent.goog
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,deepmind.google
+DOMAIN-SUFFIX,deepmind.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,aida.googleapis.com
 DOMAIN,aicode.googleapis.com
@@ -8,15 +53,12 @@ DOMAIN,alkalicontent-pa.googleapis.com
 DOMAIN,alkalimessages-pa.googleapis.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,content-push.googleapis.com
-DOMAIN-SUFFIX,gemini.gstatic.com
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,deepmind.com
+DOMAIN,speech-pa.googleapis.com
+DOMAIN,voicesearch-pa.googleapis.com
+DOMAIN,pa-assistant-be-pa.googleapis.com
+DOMAIN,assistant.google.com
 
-# ==========================================================
-# 2. [AI 生成引擎与 API] (Gemini API、AI Studio)
-# ==========================================================
+# Gemini API / AI Studio
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN,aistudio.google.com
@@ -24,89 +66,35 @@ DOMAIN,makersuite.google.com
 DOMAIN,ai.google.dev
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.googleapis.com
+
+# Vertex AI 全球、区域和双向 TLS 接口。区域名称通过连字符连接，后缀规则无法覆盖。
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-WILDCARD,*-aiplatform.googleapis.com
+DOMAIN,aiplatform.us.rep.googleapis.com
+DOMAIN,aiplatform.eu.rep.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
+
+# Antigravity 与 IDE。限定到官方域名及更新服务，避免关键词误匹配无关网站。
+# https://antigravity.google/docs/business/networking/
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,antigravity.googleapis.com
+DOMAIN,antigravity-pa.googleapis.com
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
 DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
-
-# ==========================================================
-# 3. [多媒体、预览与静态内容] (仅限 Gemini 专属)
-# ==========================================================
-DOMAIN-SUFFIX,gemini.usercontent.goog
-
-# ==========================================================
-# 4. [IDE & 开发者工具专用]
-# ==========================================================
 DOMAIN,cloudaicontent-pa.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,ide-ai.googleapis.com
 DOMAIN,idx.dev
-DOMAIN,cloudcode-pa.googleapis.com
-DOMAIN,play.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
 
-# ==========================================================
-# 5. [移动端 App 与 Gemini Live]
-# ==========================================================
-DOMAIN,speech-pa.googleapis.com
-DOMAIN,voicesearch-pa.googleapis.com
-DOMAIN,pa-assistant-be-pa.googleapis.com
-# 注意：如果你不希望手机 Google Assistant 全局走此节点，可酌情删除下一行
-DOMAIN,assistant.google.com
-
-# ==========================================================
-# 6. [鉴权与订阅安全] (保留确有必要的接口)
-# ==========================================================
+# 保留已有 Google 登录和订阅路径。这些主机也可能被其他 Google 产品使用。
 DOMAIN,oauthaccountmanager.googleapis.com
 DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN,subscriptionsfirstparty-pa.googleapis.com
 DOMAIN,identitytoolkit.googleapis.com
 DOMAIN-SUFFIX,accounts.google.com
-
-# ==========================================================
-# 7. [第三方客户端与精准兜底]
-# ==========================================================
-DOMAIN-KEYWORD,antigravity
-
-
-
-### OpenAI ###
-
-DOMAIN,browser-intake-datadoghq.com
-DOMAIN,chat.openai.com.cdn.cloudflare.net
-DOMAIN,openai-api.arkoselabs.com
-DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-DOMAIN,openaicomproductionae4b.blob.core.windows.net
-DOMAIN,production-openaicom-storage.azureedge.net
-DOMAIN,static.cloudflareinsights.com
-DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,algolia.net
-DOMAIN-SUFFIX,api.statsig.com
-DOMAIN-SUFFIX,auth0.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chatgpt.livekit.cloud
-DOMAIN-SUFFIX,client-api.arkoselabs.com
-DOMAIN-SUFFIX,events.statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,host.livekit.cloud
-DOMAIN-SUFFIX,identrust.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,launchdarkly.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,observeit.net
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,openaiapi-site.azureedge.net
-DOMAIN-SUFFIX,openaicom.imgix.net
-DOMAIN-SUFFIX,segment.io
-DOMAIN-SUFFIX,sentry.io
-DOMAIN-SUFFIX,stripe.com
-DOMAIN-SUFFIX,turn.livekit.cloud
-DOMAIN-KEYWORD,openai
-IP-CIDR,24.199.123.28/32,no-resolve
-IP-CIDR,64.23.132.171/32,no-resolve
-IP-ASN,20473,no-resolve
-
-### Claude  ###
-
-DOMAIN,cdn.usefathom.com
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
