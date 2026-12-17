@@ -14,10 +14,10 @@
 | 检索词 | 样式 |
 | --- | --- |
 | `Code-Chroma` | 渐变色底、镂空简称 |
-| `Flag-Chroma` | 渐变旗帜，部分图案使用透明镂空 |
-| `Color.png` | 原色横旗，沿用原有文件 |
+| `Flag-Chroma` | 渐变旗帜，内部图案实色显示 |
+| `Color.png` | 原色横旗，US 和 UM 使用补全星星的独立版本 |
 
-图标均为 108 × 108 透明底 PNG，每个像素的透明度与 Qure Light 对应图标一致，保留原有轮廓、镂空和留白。新版使用独立路径，导入后可在策略组中自行选择。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
+图标均为 108 × 108 透明底 PNG，保留 Qure Light 的图标尺寸和留白。部分品牌图标提高了色块的不透明度，旗帜内部使用实色，避免背景透出。新版使用独立路径，导入后可在策略组中自行选择。原有 [Light](../README.md)、[Slate](../Slate/README.md) 和 [Ink](../Ink/README.md) 仍可使用。
 
 ## 来源
 
