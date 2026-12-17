@@ -8,7 +8,7 @@
 
 ## Codex 图标
 
-搜索 `Codex` 或 `biancheng` 可以找到两款。原彩色版使用透明背景和镂空符号。搜索 `Codex-Official-Dark` 可单独找到带深色圆角底、蓝紫渐变和白色终端符号的官方图标。
+搜索 `Codex` 或 `biancheng` 可以找到两款。两款均为透明背景。原彩色版的终端符号镂空，官方渐变版保留蓝紫高光和白色终端符号。输入 `Codex-Official` 可单独找到官方渐变版。
 
 ![Codex 图标在深色与浅色背景下的对比](codex-preview.png)
 
@@ -30,7 +30,7 @@
 
 ## 来源
 
-- Codex 深色款使用 OpenAI 桌面应用内置的 `icon-codex-dark-color.png`，等比缩放到 66 × 66 像素，置于 108 × 108 透明画布中央。
+- Codex 官方渐变版取自 OpenAI 桌面应用内置的 Codex 图标前景图层，按原比例适配 66 × 66 像素的内容区，画布为 108 × 108 像素。
 
 - [Microsoft 四格圆角图标](https://raw.githubusercontent.com/Orz-3/mini/master/Color/Microsoft.png) 来自 Orz-3 mini Color。图案等比缩放至 64 × 64 像素，保留原图的圆角、间距和渐变。
 
