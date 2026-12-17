@@ -111,19 +111,3 @@ DOMAIN-SUFFIX,oauth2.googleapis.com
 DOMAIN,subscriptionsfirstparty-pa.googleapis.com
 DOMAIN,identitytoolkit.googleapis.com
 DOMAIN-SUFFIX,accounts.google.com
-
-# Cursor 编辑器、补全、插件市场和云端工作区
-# https://cursor.com/docs/enterprise/network-configuration
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,cursor-cdn.com
-DOMAIN-SUFFIX,cursorapi.com
-DOMAIN-SUFFIX,cursorvm.com
-
-# 登录、更新和远程开发使用的独立主机。只匹配指定主机，不接管整个云存储域。
-DOMAIN,accounts.x.ai
-DOMAIN,accounts.spacexsi.com
-DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
-DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
-DOMAIN,agent-stores.s3.amazonaws.com
-DOMAIN,cursor.blob.core.windows.net
