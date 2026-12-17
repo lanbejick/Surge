@@ -16,7 +16,7 @@
 
 可按品牌名搜索 `Netflix`、`Antigravity`、`OpenAI`、`Codex`、`Rex`，也可分别输入 `naifei`、`fanzhongli`、`kaifangrengongzhineng`、`biancheng`、`bofangqi`。
 
-Netflix 的 N 在完整清单中采用 40 × 66 像素的加宽版，画布仍为 108 × 108。原版 N 保留在 Original 文件夹，NETFLIX 字标保持不变。
+Netflix 的 N 在完整清单中采用 44 × 66 像素的加宽版，画布仍为 108 × 108。原版 N 保留在 Original 文件夹，NETFLIX 字标保持不变。
 
 ## 素材来源
 
