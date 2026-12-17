@@ -1,8 +1,27 @@
-# Qure Light 全拼图标集
+# Qure 全拼图标库
 
-将 [完整图标清单](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json) 或 [国家和地区清单](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-Countries.json) 的链接复制到图标库订阅入口。两份清单有重叠，任选一份即可。
+选择喜欢的样式，将对应的链接复制到 Surge 图标库订阅入口。每套完整版都包含 1,043 个图标。
+
+1. **[白色 · Qure Light](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-All.json)**　白色图标，适合深色背景
+2. **[阴影 · Qure Ink](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-All.json)**　白色图标配浅阴影，地区简称用中灰字
+3. **[彩色 · Qure Chroma](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-All.json)**　品牌配色、渐变简称和圆角方旗
+
+<details>
+<summary>仅订阅国家和地区（每套 759 个图标）</summary>
+
+[白色](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/QureLight-Countries.json) · [阴影](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Ink/QureInk-Countries.json) · [彩色](https://raw.githubusercontent.com/lanbejick/Surge/main/icon/Chroma/QureChroma-Countries.json)
+
+完整版已包含对应的国家和地区图标，无需重复订阅。
+
+</details>
+
+## 搜索图标
 
 用不带声调的连续全拼检索，例如 `xianggang`、`meiguo`、`deguo`。文件名也保留了国家代码或原版图标名。部分品牌使用功能或类别的拼音作为检索词。
+
+可按品牌名搜索 `Netflix`、`Antigravity`、`OpenAI`、`Codex`、`Rex`，也可分别输入 `naifei`、`fanzhongli`、`kaifangrengongzhineng`、`biancheng`、`bofangqi`。
+
+## 白色版文件说明
 
 | 文件夹 | 内容 | 数量 |
 | --- | --- | ---: |
@@ -13,8 +32,6 @@
 | Brands | Antigravity、OpenAI、Codex、Rex 和加宽的 Netflix N | 5 |
 
 完整清单包含 1,043 条记录。原版中与国家分类重复的 38 项和重复的 AIA 字标已从清单移除，原文件仍可通过旧链接使用。国家和地区清单包含 759 条记录。所有简称和单色旗均居中显示，外框为 72 × 52 像素。海地、圣马力诺、玻利维亚的单色徽记做了简化，圣赫勒拿彩色旗采用带盾徽的岛旗。不同地区仍各自保留检索项，条纹布局相同的旗帜可用简称或彩色版区分。
-
-可按品牌名搜索 `Netflix`、`Antigravity`、`OpenAI`、`Codex`、`Rex`，也可分别输入 `naifei`、`fanzhongli`、`kaifangrengongzhineng`、`biancheng`、`bofangqi`。
 
 Netflix 的 N 在完整清单中采用 44 × 66 像素的加宽版，画布仍为 108 × 108。原版 N 保留在 Original 文件夹，NETFLIX 字标保持不变。
 
