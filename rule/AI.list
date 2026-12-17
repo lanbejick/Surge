@@ -87,10 +87,6 @@ DOMAIN,aiplatform.us.rep.googleapis.com
 DOMAIN,aiplatform.eu.rep.googleapis.com
 DOMAIN,aiplatform.mtls.googleapis.com
 
-# Mac 上仅匹配 Antigravity 应用包内的进程（含 language_server）访问此共享 API 的请求。
-# 让客户端设置、项目发现沿用 AI 策略，浏览器和其他应用仍使用各自的 Google 分流。
-AND,((DOMAIN,www.googleapis.com),(PROCESS-NAME,/Applications/Antigravity.app/))
-
 # Antigravity 与 IDE。限定到官方域名及更新服务，避免关键词误匹配无关网站。
 # https://antigravity.google/docs/business/networking/
 DOMAIN-SUFFIX,antigravity.google
