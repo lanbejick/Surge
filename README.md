@@ -63,13 +63,6 @@ RULE-SET,https://raw.githubusercontent.com/lanbejick/Surge/main/rule/AI.list,AI
 https://raw.githubusercontent.com/lanbejick/Surge/refs/heads/main/adblock/MiniProgramAdBlocker.sgmodule
 ```
 
-> [!IMPORTANT]
-> 请先阅读[模块源码](adblock/MiniProgramAdBlocker.sgmodule)和 [MITM 说明](https://manual.nssurge.com/http/mitm.html)。使用前需启用脚本和 MITM，并在 iOS 上信任本机 Surge 生成的证书。
->
-> 模块将 `api.lxyaizyn.cn` 加入 HTTPS 解密范围。当前脚本只改写 `/api/index/checkAdFree` 的响应。
-
-**旧版迁移**　如果旧订阅路径含大写 `AdBlock`，请换用上方小写 `adblock` 链接。本地版和订阅版只需启用一个。切换后重新打开小程序。
-
 ---
 
 图标库基于 [Koolson/Qure](https://github.com/Koolson/Qure) 做了非官方扩展，仅供个人学习与交流，请勿用于商业用途。原图和商标归各自权利人所有，详见[素材来源与许可](icon/README.md#素材来源)。
