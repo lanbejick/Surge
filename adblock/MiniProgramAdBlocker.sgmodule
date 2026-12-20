@@ -1,14 +1,14 @@
 #!name=Mini Program Ad Blocker
 #!desc=微信小程序去广告合集。当前支持「Yan 集结工具箱」。需开启脚本与 MITM 并信任 Surge 证书。请勿重复启用本地版和订阅版。
-#!version=1.0.2
+#!version=1.0.3
 #!category=去广告
-#!homepage=https://github.com/lanbejick/Surge/tree/main/AdBlock
+#!homepage=https://github.com/lanbejick/Surge/tree/main/adblock
 #!requirement=SYSTEM = 'iOS'
 
 # 新增小程序共用本模块。各小程序的脚本放在 MiniPrograms 目录中单独维护，仅添加所需的接口和域名。
 [Script]
 # Yan 集结工具箱
-YanAdFree = type=http-response,pattern=^https://api\.lxyaizyn\.cn(?::443)?/api/index/checkAdFree(?:\?|$),requires-body=true,max-size=65536,script-path=https://raw.githubusercontent.com/lanbejick/Surge/main/AdBlock/MiniPrograms/YanAdFree.js,timeout=3
+YanAdFree = type=http-response,pattern=^https://api\.lxyaizyn\.cn(?::443)?/api/index/checkAdFree(?:\?|$),requires-body=true,max-size=65536,script-path=https://raw.githubusercontent.com/lanbejick/Surge/main/adblock/MiniPrograms/YanAdFree.js,timeout=3
 
 [MITM]
 hostname = %APPEND% api.lxyaizyn.cn
