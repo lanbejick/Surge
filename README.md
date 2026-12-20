@@ -53,10 +53,6 @@ RULE-SET,https://raw.githubusercontent.com/lanbejick/Surge/main/rule/AI.list,AI
 
 **Mini Program Ad Blocker** 适用于 Surge iOS。所有支持的微信小程序共用一个模块，每个小程序的脚本在 [MiniPrograms](adblock/MiniPrograms/) 目录中独立维护。
 
-| 已支持的小程序 | 处理范围 | 脚本 |
-| :--- | :--- | :--- |
-| Yan 集结工具箱 | 首页悬浮广告、兑换码列表中的广告卡片 | [YanAdFree.js](adblock/MiniPrograms/YanAdFree.js) |
-
 在 Surge 的模块管理中粘贴下方链接，安装并启用模块。模块会自动加载脚本，无需逐个导入 JS 文件。
 
 ```text
