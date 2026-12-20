@@ -1,6 +1,6 @@
 #!name=Mini Program Ad Blocker
-#!desc=微信小程序去广告合集。当前支持「Yan 集结工具箱」。需开启脚本与 MITM 并信任 Surge 证书。请勿重复启用本地版和订阅版。
-#!version=1.0.3
+#!desc=微信小程序去广告合集。当前支持「Yan 集结工具箱」。
+#!version=1.0.4
 #!category=去广告
 #!homepage=https://github.com/lanbejick/Surge/tree/main/adblock
 #!requirement=SYSTEM = 'iOS'
